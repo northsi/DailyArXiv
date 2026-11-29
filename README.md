@@ -6,29 +6,16 @@ The subheadings represent search keywords. Only the most recent articles per key
 
 Results are displayed on this website after each scheduled update.
 
-Last update: 2026-11-27
+Last update: 2026-11-30
 
 ---
 
 ## 📋 Today's Overview
-*November 27, 2026*
+*November 30, 2026*
 
-### superconductivity OR superconducting (14 new today)
+### superconductivity OR superconducting (0 new today)
 
-1. **A microscopic continuum model for moiré transition metal dichalcogenides**: Using a microscopic derivation of a continuum model retaining monolayer valence and conduction bands, the study finds an angle-independent description that reproduces moiré bands as a perturbation of a chiral model with a magic angle and predicts a strongly different orbital magnetic moment.
-2. **Stability and superstructural ordering of alkali-triel-pnictide clathrates A$_8$T$_{27}$Pn$_{19}$**: Using high-throughput density functional theory and first-principles molecular dynamics, the study finds that all alkali guests are fully ionized and that clathrate stability correlates with guest ionization potential, while targeted synthesis yielded four new ternary phases but not the predicted clathrates.
-3. **Experimental Quantum Hardware Benchmarks of Flat Non-Clifford Hypergraph States, Antipodal Obstructions, and Nonlocal Games on IBM Heron r2**: Using non-Clifford hypergraph states on two 156-qubit IBM Heron r2 processors, the study finds barrier-protected non-Clifford coherence up to entangled 16-qubit states and a calibration-aware Mermin-Peres win rate of 96.85%.
-4. **Noise threshold for learning with quantum memory**: Using Pauli memory noise analysis and a superconducting processor, the study finds the quantum memory advantage is governed by λ_X²+λ_Y²+λ_Z², with a three-qubit repetition code converting a shrinking advantage into a growing one.
-5. **Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates**: Using a two-orbital bilayer model of the double stripe spin-density-wave state, the study finds orbital-selective Raman peaks at distinct energy scales in the B2g and B1g channels, showing SDW Raman peak positions cannot be identified with a single gap.
-6. **Full-chip constrained quantum annealing via self-calibrating spin-susceptibility control**: Using a hardware-native quantum-classical primal-dual workflow (SelfCal-QSQN) on D-Wave processors, the study finds raw QPU constraint violation of 0.108 ± 0.017 at 4,560 qubits, reaching 83.3% exact feasibility after 1-bit polish.
-7. **Native higher-order optimization with entropy quantum computing**: Using the Dirac-3S entropy quantum computing system on six cubic and quartic industrial instances, the study finds all ran natively and returned feasible solutions, but the advantage is expressibility and mapping cost, not solution quality.
-8. **Predicted high-$T_{\rm c}$ superconductivity above 130 K in metastable cubic MH$_4$ compounds at ambient pressure**: Using high-throughput first-principles calculations, the study finds bcc PtHg4-type MH4 compounds PtH4, AuH4, and PdH4 with superconducting critical temperatures of 84 K, 89 K, and 133 K at ambient pressure.
-9. **Ancilla-Assisted Accelerated Readout of Transmon Qubits**: Using analytical dispersive-approximation results extended by branch analysis with realistic noise and gate times, the study finds an ancillary-transmon scheme approximately doubles the resonator frequency shift, reducing measurement duration by a factor of about 0.6.
-10. **Real-Time Cryo-CMOS Photon-Number Readout from a Single SNSPD**: Using a cryogenic electronic circuit operating close to the SNSPD that isolates single-photon detection events directly from the detector signal, the study finds photon-number readout latency reduced to 13.9 ± 0.3 ns.
-11. **Stability and quasi-normal ringing in analogue black-white holes in SNAIL-based traveling-wave parametric amplifiers**: Using supersymmetric quantum mechanics and numerical/semi-analytic quasi-normal-mode calculations in the dispersionless effective theory of a SNAIL-TWPA circuit, the study finds no normalizable negative modes and derives QNM frequencies that set the timescale at which nonlinear dispersion becomes effective.
-12. **Reproducible distributions of energy-relaxation times in superconducting qubits from broadband SWAP spectroscopy**: Using SWAP spectroscopy to sweep a flux-tunable qubit's frequency over several GHz and pooling the quality factor Q = 2πf01T1, the study finds the broadband cumulative Q distribution is reproducible across four thermal cycles over 326 days, with medians spreading an order of magnitude less than single-frequency repeats.
-13. **Superconductivity from a Cooper surface instability in a nodal Bose metal**: Using the exactly solvable normal state of a momentum-space t–J model, the study finds a nodal Bose metal with Cooper surfaces where pair addition/removal costs no energy, whose logarithmic pair-susceptibility divergence lets arbitrarily weak attraction stabilize a correlated nodal d-wave superconductor.
-14. **Crystal-Symmetry-Dependent Field-Free Superconducting Diode Effect in CoPt/Nb Heterostructures**: Using epitaxial
+*No new papers passed screening today.*
 
 ---
 
