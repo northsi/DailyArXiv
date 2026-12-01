@@ -7162,5 +7162,142 @@
     "Finding_Summary": "Using epitaxial",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.41625v1": {
+    "Title": "Toward Foundation Models for Quantum Dynamics with Provable Generalization",
+    "Date": "2026-11-30T16:57:03Z",
+    "Quality_Filter": {
+      "fingerprint": "8c687faaecabfe67e53572618289c6c3c47a47210cd280a93f51efea88410cd3",
+      "reject": false
+    },
+    "Finding_Summary": "Using a physically grounded foundation model trained on noisy measurements without Hamiltonian knowledge, the study finds observable dynamics learnable with sample complexity independent of system size and polynomial in evolution horizon, confirmed in simulations and superconducting-processor data.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.41612v1": {
+    "Title": "Superfluid weight in a Bardeen-Cooper-Schrieffer (BCS) model of heavy and light fermions of twisted bilayer graphene",
+    "Date": "2026-11-30T16:49:36Z",
+    "Quality_Filter": {
+      "fingerprint": "0397facbadbcb70ecdf7ae767d75fdfb002eb79a0d2f3c4a39880d6ecc11f3eb",
+      "reject": false
+    },
+    "Finding_Summary": "Using a BCS formalism with the topological heavy fermion model, the study finds that light electrons are crucial for superfluid weight stiffness despite pairing residing in heavy electrons, with calculated stiffness and transition temperatures consistent with experiments.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.41477v1": {
+    "Title": "Magnetic feedback cooling of a Meissner-levitated micromagnet",
+    "Date": "2026-11-30T15:58:25Z",
+    "Quality_Filter": {
+      "fingerprint": "3e1345fd72ca2cc11bff2a37e5539e7d186d2a17430a0813f30d31a558c8256d",
+      "reject": false
+    },
+    "Finding_Summary": "Using magnetic feedback cooling of a levitated micromagnet's librational mode in a superconducting Meissner trap, the study finds cooling from 7.9 ± 1.3 K to 6 ± 1 mK at low pressure.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.41369v1": {
+    "Title": "Special Applications of Superconducting Magnets",
+    "Date": "2026-11-30T15:12:47Z",
+    "Quality_Filter": {
+      "fingerprint": "870d68ac5a067ac2ba787fc0c85594c2f9ae251c4bb1e9fe99d5a4da15250955",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2611.41265v1": {
+    "Title": "Unified Probabilistic Error Cancellation and Zero-Noise Extrapolation for Mid-Circuit Quantum Measurements",
+    "Date": "2026-11-30T14:20:29Z",
+    "Quality_Filter": {
+      "fingerprint": "d96d97c458e28ad28feab126957288f0a7ec2e97705cbbac459b70dfa8e174e7",
+      "reject": false
+    },
+    "Finding_Summary": "Using a unified probabilistic error cancellation and zero-noise extrapolation framework for Pauli-tailored mid-circuit measurement instruments, the study finds phase-expectation estimates closer to ideal than conventional readout correction in simulations and a 20-qubit processor demonstration.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.41036v1": {
+    "Title": "Dissipation fingerprints of chiral topological superconductors",
+    "Date": "2026-11-30T12:26:09Z",
+    "Quality_Filter": {
+      "fingerprint": "7d079fd1185a19c14824ec9eb0b9f28d40f8f72d7f7b62833d74d99b1c4e360a",
+      "reject": false
+    },
+    "Finding_Summary": "Using analysis of hybrid quantum anomalous Hall–TSC junctions, the study finds that phases with Chern numbers N=0, 1, 2 share identical half-quantized conductance but exhibit distinct spatial dissipation profiles, identifying dissipation imaging as a fingerprint for chiral Majorana modes.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.41014v1": {
+    "Title": "Enhancing the Sensitivity of Amorphous MoSi SNSPDs by Helium Ion Irradiation",
+    "Date": "2026-11-30T12:15:50Z",
+    "Quality_Filter": {
+      "fingerprint": "fe6bc570d008b8364a226673c358a2978100678ed9fe6130023998c795164698",
+      "reject": false
+    },
+    "Finding_Summary": "Using helium-ion irradiation of amorphous MoSi SNSPDs across varying fluences, the study finds that intrinsic photon sensitivity increases with fluence while the switching current decreases substantially.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.40907v1": {
+    "Title": "Characterisation of Superconducting Qubits up to 2 K",
+    "Date": "2026-11-30T11:04:09Z",
+    "Quality_Filter": {
+      "fingerprint": "08b26224931727743511df710932f5fa3105a996d2f4a886ced315f967940e3c",
+      "reject": false
+    },
+    "Finding_Summary": "Using Nb/Al/AlOx/Al/Nb multilayer transmons measured between 50 mK and 2 K, the study finds a coupled microwave response persisting up to 2 K, with coherence times tracked to 400 mK.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.40890v1": {
+    "Title": "Unlocking scalable manufacturing of high-performance integrated electro-optic circuits via substrate engineering",
+    "Date": "2026-11-30T10:41:40Z",
+    "Quality_Filter": {
+      "fingerprint": "25b1ea7effac7ae869be8aca580d34923fa129958f564573405f1d556fe65a28",
+      "reject": false
+    },
+    "Finding_Summary": "Using a photonic trap-rich lithium-tantalate-on-insulator platform combining carrier-trapping silicon with hydrogen-free buried oxide, the study finds reduced microwave loss, yielding ultralow optical losses and broader modulator bandwidths.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.40790v1": {
+    "Title": "Tunable Majorana corner modes in a quantum spin Hall superconductor heterostructure overlaid with magnetic meron textures",
+    "Date": "2026-11-30T09:42:55Z",
+    "Quality_Filter": {
+      "fingerprint": "1246ed03c38b10c5923869f86d2d1cd6d71caaad3e81110fa54a3c96ddf9c227",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2611.40759v1": {
+    "Title": "Realization of Quantum Switch with Superconducting Qubits",
+    "Date": "2026-11-30T09:24:46Z",
+    "Quality_Filter": {
+      "fingerprint": "1c6e63e738d76c8451f7c5cf787789c0a3fcdec2d4a8f3c561e0a4022b13922a",
+      "reject": false
+    },
+    "Finding_Summary": "Using superconducting qubits with a logical qubit encoding scheme, the study experimentally realizes a quantum switch and demonstrates enhanced quantum communication capacity through noisy channels.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.40724v1": {
+    "Title": "Learning non-Markovian noise on a quantum processor",
+    "Date": "2026-11-30T09:04:23Z",
+    "Quality_Filter": {
+      "fingerprint": "804eb89611d81a98d4b4bbef5af4a8b39b4157dfe1f91fe1a465b9de4d2bcb8d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a resource-efficient neural-network-based approach demonstrated on a superconducting quantum processor, the study finds that single causal-break instrument observations accurately predict non-Markovianity.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.40570v1": {
+    "Title": "Dynamic backaction in ferromagnet--superconductor hybrids: Coupled micromagnetic and Ginzburg--Landau modeling of ferromagnetic resonance",
+    "Date": "2026-11-30T06:51:32Z",
+    "Quality_Filter": {
+      "fingerprint": "157966dca4cefce91a7cb61895de99fb33c7c41fc9411952124d6e16e555e787",
+      "reject": false
+    },
+    "Finding_Summary": "Using a self-consistent numerical model coupling Landau–Lifshitz–Gilbert and time-dependent Ginzburg–Landau equations, the study finds that dynamic backaction produces a blueshift in ferromagnetic resonance of a single-domain sphere above a superconducting plane, whereas static screening alone predicts a redshift.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
