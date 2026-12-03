@@ -7299,5 +7299,158 @@
     "Finding_Summary": "Using a self-consistent numerical model coupling Landau–Lifshitz–Gilbert and time-dependent Ginzburg–Landau equations, the study finds that dynamic backaction produces a blueshift in ferromagnetic resonance of a single-domain sphere above a superconducting plane, whereas static screening alone predicts a redshift.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.04316v1": {
+    "Title": "Electromechanics based on inductive coupling in a DC-SQUID with highly transparent Josephson junctions",
+    "Date": "2026-12-02T18:42:53Z",
+    "Quality_Filter": {
+      "fingerprint": "67a2d628d5d957638fb3a826ef4cc718b05f16393f51bbf0285a8726e4eb7689",
+      "reject": false
+    },
+    "Finding_Summary": "Using an electromechanical platform with inductive coupling between a carbon nanotube resonator and a superconducting transmission-line resonator, the study finds that the single-photon strong-coupling regime is within reach using parameters already achieved in previous experiments.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2512.01415v2": {
+    "Title": "Field-free diode effects in one-dimensional superconductor: a complex interplay between Fulde-Ferrell pairing and altermagnetism",
+    "Date": "2026-12-02T18:02:18Z",
+    "Quality_Filter": {
+      "fingerprint": "4083d1e35b7e4949571ba1ee30c154d390cdb72c418f5f2cebc8d69d507a42bb",
+      "reject": false
+    },
+    "Finding_Summary": "Using models of Ising and Rashba spin-orbit coupling with two-component altermagnetism in one dimension, the study finds that the superconducting and Josephson diode effects persist without external magnetic field, and that the Josephson diode effect exists even without altermagnetism and spin-orbit coupling due to finite-momentum Cooper pairs.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.04207v1": {
+    "Title": "Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Data Centers: An Efficiency Analysis and Cost Assessment",
+    "Date": "2026-12-02T17:30:54Z",
+    "Quality_Filter": {
+      "fingerprint": "e27918cdbb1307ec24a7fd8ae630b7d774d6b822a9863a534232102c1b3fd6ca",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2510.13584v2": {
+    "Title": "Inverse designed Hamiltonians for perfect state transfer and remote entanglement generation, and applications in superconducting qubits",
+    "Date": "2026-12-02T16:47:50Z",
+    "Quality_Filter": {
+      "fingerprint": "588cb648f9e43d1aa259da66579ab7701ea3d03a442c02836728aa9f451f8817",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.04039v1": {
+    "Title": "Classical reproduction of quantum advantage experiments on thermalizing many-body dynamics",
+    "Date": "2026-12-02T15:45:47Z",
+    "Quality_Filter": {
+      "fingerprint": "a0758415f5f0e77f982af0ae5cc0b9318922bb7a4ab18178a780d0208f609ba8",
+      "reject": false
+    },
+    "Finding_Summary": "Using a parameter-free classical algorithm based on prethermal Gibbs states of small patches, the study finds it reproduces the IBM processor's measured magnetization to 0.016 and two correlators to 0.008 in under an hour on a single GPU, so quantum advantage is not established for these observables.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2606.14489v3": {
+    "Title": "Physics-Informed Variational Quantum Classifier for Phase Detection in Strongly Correlated Matter",
+    "Date": "2026-12-02T14:32:59Z",
+    "Quality_Filter": {
+      "fingerprint": "1346f4826ffb59f7324f4f425c219ef159ff72a246d1c7234941336f0421e5df",
+      "reject": false
+    },
+    "Finding_Summary": "Using a physics-informed variational quantum classifier built from Trotterised time evolution of an effective Hamiltonian and validated on a superconducting processor, the study finds it converges to the optimal Ramsey interferometry protocol and preserves the relative ordering of topological phases despite hardware noise.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.03743v1": {
+    "Title": "Hierarchical Equations of Motion for Single-Qubit Fixed and Randomized Superconducting Circuits under Composite $1/f$ and Random Telegraph Noise",
+    "Date": "2026-12-02T12:34:19Z",
+    "Quality_Filter": {
+      "fingerprint": "beb05a8625efc768cc6c91c6022cbb71ef2e302d63dbfd4a03aa2e0f5dc268e9",
+      "reject": false
+    },
+    "Finding_Summary": "Using a deterministic matrix product state framework coupling hierarchical equations of motion to a stochastic Liouville equation, extended to a randomized benchmarking protocol, the study finds that cross-gate bath memory governs non-Gaussian error accumulation, producing protocol-dependent infidelity shifts that resetting auxiliary density operators suppresses.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.03553v1": {
+    "Title": "Anomalous time-dependence of large-scale quasiparticle creation events in superconductors: Evidence for two-level system avalanches",
+    "Date": "2026-12-02T10:09:46Z",
+    "Quality_Filter": {
+      "fingerprint": "6b9ddaba55d3ec121286b0d49be8f11c64f4d430c80bd02d79f34e6ed6e25acf",
+      "reject": false
+    },
+    "Finding_Summary": "Using measurements from a 5-qubit device compared against proposed error mechanisms, the study finds the observed complex time dependence is consistent with interacting two-level systems undergoing avalanche dynamics causing correlated errors.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.03441v1": {
+    "Title": "A categorical harness for simultaneous end-to-end compilation of variational quantum programs",
+    "Date": "2026-12-02T09:03:48Z",
+    "Quality_Filter": {
+      "fingerprint": "d28a6e81677dadc571441e9d3dce305612e25efabc3acc0d9622eb6a1e2d6502",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.03429v1": {
+    "Title": "Where does the quantum step sit? Wave-particle duality in light-matter interaction",
+    "Date": "2026-12-02T08:57:46Z",
+    "Quality_Filter": {
+      "fingerprint": "19ff6a2f8a1860ed41635a292ad0a4e5692b7bb82eb24d9cfb4b1152f68f8be6",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.03365v1": {
+    "Title": "Charge-density-wave-induced Dzyaloshinskii--Moriya exchange in the presence of superconductivity",
+    "Date": "2026-12-02T08:09:45Z",
+    "Quality_Filter": {
+      "fingerprint": "ceab6539262e35ad36f1f3850fe84b034daa48f4873e55d0ccf15afcdf412a2d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a self-consistent Rashba lattice model with superconducting and charge-density-wave order, the study finds singlet pairing strongly suppresses the CDW-induced sideband Dzyaloshinskii–Moriya exchange, identifying pairing as a mechanism to change magnetic exchange chirality while charge order remains largely intact.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.03363v1": {
+    "Title": "Possible unconventional superconductivity originating from hidden ladders in Sr$_3M_2$O$_5$Cl$_2$ ($M=$V, Nb)",
+    "Date": "2026-12-02T08:07:37Z",
+    "Quality_Filter": {
+      "fingerprint": "22d8ce05a211fc5215d53a6c13fcfcb7ba98a082c1ba7bcfea189874ee2a3abf",
+      "reject": false
+    },
+    "Finding_Summary": "Using an analysis of the electronic structure of bilayer oxychlorides Sr₃M₂O₅Cl₂, the study finds that despite reduced one-dimensionality, the hidden-ladder mechanism still works and these materials exhibit a strong tendency towards superconductivity.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2509.26447v3": {
+    "Title": "Non-local edge mode hybridization in the long-range interacting Kitaev chain",
+    "Date": "2026-12-02T07:42:03Z",
+    "Quality_Filter": {
+      "fingerprint": "eabf3ffeceb8880252fc4d29f1032fada5ee58455f7db00f7426d4e638c6dbb2",
+      "reject": false
+    },
+    "Finding_Summary": "Using a self-consistent long-range Kitaev chain, the study finds that algebraic edge-mode decay with system size persists for all interaction exponents ν > 0 despite exponential wavefunction localization, so edge modes remain massless in the thermodynamic limit.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.03300v1": {
+    "Title": "Ancilla-free quantum simulation of string and matter dynamics in a $(2+1)$-dimensional $\\mathbb Z_2$-Higgs gauge theory",
+    "Date": "2026-12-02T07:16:13Z",
+    "Quality_Filter": {
+      "fingerprint": "ed0fe7b11bc34c67ee0689991daa8807a6b0cb3dfd9d148357d372bdd38a0fc1",
+      "reject": false
+    },
+    "Finding_Summary": "Using a 63-qubit IBM Nighthawk r2 processor to simulate a (2+1)-dimensional Z₂ gauge theory with dynamical Ising matter, the study observes local onset of string breaking at the bare pair-creation resonance, with matter growth at string endpoints consistent with partial screening.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.34474v2": {
+    "Title": "Noise threshold for learning with quantum memory",
+    "Date": "2026-12-02T06:51:56Z",
+    "Quality_Filter": {
+      "fingerprint": "ec28c1445b35912d9cc5e2ae5c88c49cefb8c98ace38b9ec530f212cbe4ed9e5",
+      "reject": false
+    },
+    "Finding_Summary": "Using Pauli-memory noise analysis and a three-qubit repetition code on a superconducting processor, the study finds that memory advantage is governed by λ_X²+λ_Y²+λ_Z², with coded memories retaining a growing advantage within 1% of the threshold.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
