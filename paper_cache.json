@@ -7452,5 +7452,147 @@
     "Finding_Summary": "Using Pauli-memory noise analysis and a three-qubit repetition code on a superconducting processor, the study finds that memory advantage is governed by λ_X²+λ_Y²+λ_Z², with coded memories retaining a growing advantage within 1% of the threshold.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.06317v1": {
+    "Title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+    "Date": "2026-12-03T18:59:48Z",
+    "Quality_Filter": {
+      "fingerprint": "2c8d0c31dcfd28afd8f8567a50bf1e59420cb217dc24723a180e3d3c4c25a973",
+      "reject": false
+    },
+    "Finding_Summary": "Using a superconducting quantum processor realizing the Hubbard-Holstein model with mid-circuit phonon monitoring, the study finds that electron-phonon entanglement causes mobility suppression (a phonon-induced quantum Zeno effect) and that phonon measurements erase electron position information and restore mobility.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.06205v1": {
+    "Title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
+    "Date": "2026-12-03T18:18:23Z",
+    "Quality_Filter": {
+      "fingerprint": "9d0e571603f1767f84758c7ab12c9cf13a142275fc2ad253f40a4d224e8628f8",
+      "reject": false
+    },
+    "Finding_Summary": "Using ancilla-qubit-based sensing protocols with a transmon coupled to a thermal microwave cavity mode, the study finds displacement sensing remains effective for thermal occupations up to about 1400, with substantial advantages over conventional baselines.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2601.12264v5": {
+    "Title": "Quaternionic superconductivity links spinful pairing, topology, and charge-$4e$ order",
+    "Date": "2026-12-03T18:08:56Z",
+    "Quality_Filter": {
+      "fingerprint": "a1f608d84eb6f2f05fac488fc60334dc9961c926487e09a1665bb96239d2e8ca",
+      "reject": false
+    },
+    "Finding_Summary": "Using a weak-coupling analysis and a square-lattice Rashba model with Wilson-loop calculations, the study finds that increasing triplet amplitude drives a transition between gapped phases through a nodal interval, with class-DIII index ν=0 on the weak-triplet side and ν=1 on the strong-triplet side.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.06168v1": {
+    "Title": "From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware",
+    "Date": "2026-12-03T17:56:48Z",
+    "Quality_Filter": {
+      "fingerprint": "616bef380f985fbc3b3ffae41dce29a77086eb6089ce01047b832780de1623c3",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.04207v2": {
+    "Title": "Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Facilities: An Efficiency Analysis and Cost Assessment",
+    "Date": "2026-12-03T17:46:30Z",
+    "Quality_Filter": {
+      "fingerprint": "a84ed8ababf3c749f74d53b9053b3630d26a4e30c34a5efe4b9c1e7627b927ec",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2606.17191v2": {
+    "Title": "How twist angle inhomogeneity masks the superconducting order parameter symmetry",
+    "Date": "2026-12-03T17:31:38Z",
+    "Quality_Filter": {
+      "fingerprint": "5d537ad59549ed2ff32cc7e31284b1dba3570eea1e3f145bb4502dcbb7b6b241",
+      "reject": false
+    },
+    "Finding_Summary": "Using a random impedance network based on elasticity-theory-modeled twist-angle disorder, the study finds that long-ranged inhomogeneities smear the BKT transition and can obscure the distinction between nodal and fully gapped order parameters.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.17579v2": {
+    "Title": "Chiral topological phases of proximitized planar germanium",
+    "Date": "2026-12-03T17:06:27Z",
+    "Quality_Filter": {
+      "fingerprint": "8b198949d86bc8886744420fe00d43fcefa2087a2ab052ed3e2bb4a120e8e61a",
+      "reject": false
+    },
+    "Finding_Summary": "Using effective single-band models with parameters from a self-consistent Schrödinger-Poisson calculation, the study finds that a planar germanium hole gas can host distinct topological phases with Chern numbers up to four, including an experimentally accessible C=3 phase in unstrained germanium.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.06080v1": {
+    "Title": "Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism",
+    "Date": "2026-12-03T17:05:16Z",
+    "Quality_Filter": {
+      "fingerprint": "fffc4a3e97d8038bf2ebdeac9922e2ed442309b7c4baa8dbe256984c1febe936",
+      "reject": false
+    },
+    "Finding_Summary": "Using symmetry analysis, tight-binding models, and first-principles calculations, the study finds that an electric field transforms a spin-degenerate antiferromagnet into an altermagnet, enabling electrically driven topological transitions and Majorana zero modes in planar Josephson junctions without a Zeeman field.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.06051v1": {
+    "Title": "The impact of the $SO(5)/SO(2)$ Stiefel sigma model on Zhang's unified model",
+    "Date": "2026-12-03T16:48:21Z",
+    "Quality_Filter": {
+      "fingerprint": "19b09b47409cdbbc78e06724ab3cfe06482e000f5c74838438226c584e6caa56",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.06046v1": {
+    "Title": "Improved quantum algorithm for factoring integers with Jacobi symbol",
+    "Date": "2026-12-03T16:44:22Z",
+    "Quality_Filter": {
+      "fingerprint": "60bd1e6a24ff7943276370d479dd5957761ec3b38f0dd9c1fa5dccf083bd511a",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2511.05601v2": {
+    "Title": "Josephson Diode Effect for a Kitaev Ladder System",
+    "Date": "2026-12-03T16:31:01Z",
+    "Quality_Filter": {
+      "fingerprint": "0ae37df8c91e437893931ebeff6f0ceeb070ee83f16c5398ef3d632c1bd6c95d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Kitaev-ladder Josephson junction model resolved into bonding and antibonding channels, the study finds a field-free Josephson diode effect arising purely from geometry when the leg-to-leg phase difference breaks time-reversal and leg-exchange symmetry.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.05998v1": {
+    "Title": "Altermagnetically ordered vortex cores in superconductors",
+    "Date": "2026-12-03T16:15:33Z",
+    "Quality_Filter": {
+      "fingerprint": "43d141535c41d2bc83d17ed90f0e92d3a2430b31887fc092ae286bb509156d2f",
+      "reject": false
+    },
+    "Finding_Summary": "Using a periodic Ginzburg–Landau vortex-lattice solver with a free Néel field, the study finds that a dynamical Ising-like Néel field nucleates continuously in vortex cores of an altermagnetic superconductor, with the gradient coupling enlarging the ordered region and making the Néel core elliptical.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.05898v1": {
+    "Title": "Character of the metamagnetic phase transition of $UTe_2$ near the critical pressure",
+    "Date": "2026-12-03T15:21:36Z",
+    "Quality_Filter": {
+      "fingerprint": "7ec210827abd38ffdccd3adb68928c86d3f52e0ca2567348830ba747645a9c63",
+      "reject": false
+    },
+    "Finding_Summary": "Using angle-dependent transport measurements near the critical pressure, the study finds that the b-axis field component primarily drives the metamagnetic transition, which acts as a sharp cutoff for superconductivity, with superconductivity spilling over the H_m boundary indicating phase coexistence.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.05814v1": {
+    "Title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method",
+    "Date": "2026-12-03T14:33:49Z",
+    "Quality_Filter": {
+      "fingerprint": "6d5c5985f81c46b3d6cebb32c95263e3a7ef98a3f24244dc12e45e61f6fbbaee",
+      "reject": false
+    },
+    "Finding_Summary": "Using the quantum one-step simplified lattice Boltzmann method with global acoustic-energy estimation on simulators and hardware, the study finds that shot cost is independent of lattice size for a single-site pulse, though noisy backends underestimate energy by −1.4% to −33%.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
