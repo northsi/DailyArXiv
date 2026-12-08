@@ -7594,5 +7594,155 @@
     "Finding_Summary": "Using the quantum one-step simplified lattice Boltzmann method with global acoustic-energy estimation on simulators and hardware, the study finds that shot cost is independent of lattice size for a single-site pulse, though noisy backends underestimate energy by −1.4% to −33%.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2605.15610v2": {
+    "Title": "Non-Relativistic Spin-Orbit Interaction in Triplet Superconductors: Edelstein Effect and Spin Pumping by Electric Fields",
+    "Date": "2026-12-07T04:19:08Z",
+    "Quality_Filter": {
+      "fingerprint": "844d60c903b3e2938487db7c70c8ff65ad58508d2f909b73a31619530e6c97c7",
+      "reject": false
+    },
+    "Finding_Summary": "chains, the study derives T–h phase diagrams showing a chain-odd pair-density-wave state for in-plane fields and finite-q pairing favored for fields along the chains.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2610.09248v2": {
+    "Title": "Superconducting Diode Effect Due to the Inverse Spin Hall Effect in Josephson Junctions with Extrinsic Spin-Orbit Interaction",
+    "Date": "2026-12-07T03:47:23Z",
+    "Quality_Filter": {
+      "fingerprint": "d2da9ead8059d9bcd2de378bc20087b452e3073035c0b4ff6803dbd79069ea00",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.10256v1": {
+    "Title": "Electrically and Optically Induced Fractional Hybrid-Layer Generalized Wigner Crystals in Moiré Heterostructures",
+    "Date": "2026-12-07T03:22:51Z",
+    "Quality_Filter": {
+      "fingerprint": "2e11abf8c64674744a29d3df165e1cb2dd5840597d985248ae27097b64a0276f",
+      "reject": false
+    },
+    "Finding_Summary": "Using a minimal three-dimensional tight-binding model of a locally noncentrosymmetric superconductor with alternating-chirality",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.10230v1": {
+    "Title": "Silicon dioxide-based Josephson junctions in superconducting qubits",
+    "Date": "2026-12-07T02:44:51Z",
+    "Quality_Filter": {
+      "fingerprint": "12e429c7ea13c44e7ad5a46676dc8c42367af4e04f3aa5f5dec7c32a044396fb",
+      "reject": false
+    },
+    "Finding_Summary": "Using a tight-binding model with Ising-type antisymmetric spin-orbit coupling that alternates sign between neighboring chains, the study finds that in-plane fields produce a chain-odd pair-density-wave state, whereas chain-axis fields favor finite-momentum Cooper pairing.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.10217v1": {
+    "Title": "High-fidelity single qubit gates enabled by high-coherence transmons in the charge sensitive regime",
+    "Date": "2026-12-07T02:35:37Z",
+    "Quality_Filter": {
+      "fingerprint": "5ce1b72022c2ed0ee647481233353e4515018886a2e46d508f65a4c7ee13d408",
+      "reject": false
+    },
+    "Finding_Summary": "Using a minimal tight-binding model and linearized gap equation for finite center-of-mass momentum, the study finds a chain-odd pair-density-wave state for in-plane fields and finite-q pairing for fields along the chains.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.09754v1": {
+    "Title": "Locally noncentrosymmetric superconductivity from staggered chirality",
+    "Date": "2026-12-06T14:15:50Z",
+    "Quality_Filter": {
+      "fingerprint": "4a235530117809542451e47562540a8c07b1e3eb9329c6c9a0100977ff7ae684",
+      "reject": false
+    },
+    "Finding_Summary": "Using a weak-coupling tight-binding model of a locally noncentrosymmetric superconductor with alternating-chirality chains, the study finds that the alternating Ising spin-orbit interaction yields a chain-odd pair-density-wave state for in-plane fields and finite-q pairing along the chains.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.09725v1": {
+    "Title": "Screened disorder and the superconducting onset in Lifshitz holography",
+    "Date": "2026-12-06T13:40:38Z",
+    "Quality_Filter": {
+      "fingerprint": "6509e1bd9281e846cfed59e9c79dc36f183b3820f75ae85c4bc5ced16262516d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a five-dimensional Lifshitz model with Dirac–Born–Infeld screening, the study finds the superconducting onset deficit scales as n^(-1/6) at long screening lengths and as n^(-(Δ_Ψ-2)/3) for short screening lengths.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2607.24937v2": {
+    "Title": "Resolving Structure in Prethermal Floquet Dynamics with Precision Quantum Computation",
+    "Date": "2026-12-06T13:26:32Z",
+    "Quality_Filter": {
+      "fingerprint": "0eff335c304ece20ab2f3a3948ad4d586355346e5ed49b650f6e6f27f1d0b9c4",
+      "reject": false
+    },
+    "Finding_Summary": "Using QESEM error suppression and mitigation on an IBM Heron r3 processor, the study finds long-lived subharmonic prethermal oscillations in Floquet Ising systems up to 74 qubits, with oscillation amplitude decreasing unexpectedly slowly with system size.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.09609v1": {
+    "Title": "Implementation of a flux-based superconducting sigma neuron for perceptron-type neural networks",
+    "Date": "2026-12-06T10:49:40Z",
+    "Quality_Filter": {
+      "fingerprint": "0750522d8191ffa528e11f735b9397b9f5f35f95b455f28366a3897b1cffaf9a",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2610.19751v2": {
+    "Title": "Quantum-enhanced Search for Galactic Dark Photons Using Cat-State Cavities",
+    "Date": "2026-12-06T10:39:59Z",
+    "Quality_Filter": {
+      "fingerprint": "687385c3920175083ec80ef0fd2b49a9e370d7b4d920833274b0c86c072d26b3",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2608.28168v2": {
+    "Title": "A quantum generative model for in silico clinical trials using scarce training datasets",
+    "Date": "2026-12-06T10:24:18Z",
+    "Quality_Filter": {
+      "fingerprint": "a850c0a3ed5496d4d639473e63d8efd61a2681c1a22c2551f938f5c16da959c5",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2408.15402v3": {
+    "Title": "Origin and control of ZZ couplings in superconducting qubits",
+    "Date": "2026-12-06T08:55:05Z",
+    "Quality_Filter": {
+      "fingerprint": "c5dc2ebc9c08559ad7fba5b6243f3cf90aa472ce3cc78e80b2ea8b17a326384d",
+      "reject": false
+    },
+    "Finding_Summary": "Using analytical mapping of energy-level repulsions and multi-loop exchange pathways in a two-transmon coupler architecture, the study finds exact pathway cancellation can suppress static ZZ coupling to 1–10 Hz.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2607.04168v3": {
+    "Title": "Cuprate d-wave superconductivity based on Non perturbative many body theory for spin fluctuation",
+    "Date": "2026-12-06T07:20:12Z",
+    "Quality_Filter": {
+      "fingerprint": "8c9428a08f3244f149647b477563b8f29e3f3d254667b4e798de95e5b9e7b1c6",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2508.14283v3": {
+    "Title": "Pinning of Van Hove singularities and correlated insulators in M-valley twisted transition metal dichalcogenides",
+    "Date": "2026-12-06T05:50:07Z",
+    "Quality_Filter": {
+      "fingerprint": "4a9bffe616c57075c5f4b1acdd7aed37ea3cda7c70b10dd866819d3feed1a982",
+      "reject": false
+    },
+    "Finding_Summary": "Using self-consistent Hartree-Fock calculations, the study finds that interactions and interlayer bias strongly modify M-valley moiré bands, pinning Van Hove singularities to the Fermi energy and producing near-degenerate ferromagnetic and antiferromagnetic phases at half-filling.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.09367v1": {
+    "Title": "Supercurrent Confined to Edges in Bulk-Conducting SnTe(111) Films",
+    "Date": "2026-12-06T03:55:06Z",
+    "Quality_Filter": {
+      "fingerprint": "2c0e3062d48ee51729be5f4827842cb78fe0dba15e95ed4d03a5a3510b8f2552",
+      "reject": false
+    },
+    "Finding_Summary": "Using molecular beam epitaxy to grow SnTe(111) films and fabricate Josephson junctions, the study finds an edge-confined supercurrent resilient to magnetic fields up to 0.8 T out of plane and 6 T in plane, exhibiting a Josephson diode effect.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
