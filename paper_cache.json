@@ -7744,5 +7744,158 @@
     "Finding_Summary": "Using molecular beam epitaxy to grow SnTe(111) films and fabricate Josephson junctions, the study finds an edge-confined supercurrent resilient to magnetic fields up to 0.8 T out of plane and 6 T in plane, exhibiting a Josephson diode effect.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2503.10204v3": {
+    "Title": "A Useful Metric for the NISQ Era: Qubit Error Probability and Its Role in Zero Noise Extrapolation",
+    "Date": "2026-12-07T18:55:16Z",
+    "Quality_Filter": {
+      "fingerprint": "cebfb95433ca5eb347741e600ba6a42a159e5ac0e502bd405dc04a74cff0c4cd",
+      "reject": false
+    },
+    "Finding_Summary": "Using qubit error probability-guided zero noise extrapolation on IBM Heron processors, the study finds that this method suppresses observable errors beyond circuit-depth-scaled ZNE in Trotterized simulations of up to 68 qubits.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.11548v1": {
+    "Title": "Heat-Driven Voltage Amplification in a Superconducting Tunnel Junction",
+    "Date": "2026-12-07T17:33:54Z",
+    "Quality_Filter": {
+      "fingerprint": "1c6ce4b4c0b471bd21fad066d4152c66d53bfa91bfcfb4e900df4693b138d49f",
+      "reject": false
+    },
+    "Finding_Summary": "Using an asymmetric aluminum-based superconducting tunnel junction at 25 mK, the study finds voltage gains exceeding 10 dB for a 1 μV input via negative differential resistance.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.11514v1": {
+    "Title": "Ultra-high-rate qLDPC codes with static qubits",
+    "Date": "2026-12-07T17:11:07Z",
+    "Quality_Filter": {
+      "fingerprint": "ae561c8f0a2b9585a304a8f98e6f361c143575686b50a49806111a84d1bc6bb8",
+      "reject": false
+    },
+    "Finding_Summary": "Using compact ultra-high-rate quantum low-density parity-check codes on static processors, the study finds a distance-16 code reaches a logical error rate of ~2×10⁻¹¹ per logical qubit and round at a physical error rate of 10⁻³.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2602.06781v3": {
+    "Title": "Current precision in interacting hybrid Normal-Superconducting systems",
+    "Date": "2026-12-07T17:06:04Z",
+    "Quality_Filter": {
+      "fingerprint": "9b618a55b83f7ead0b42164b0fc420559bbcd9c383ecd97818b451b16a8d0f89",
+      "reject": false
+    },
+    "Finding_Summary": "Using a generalized master equation with full counting statistics, the study finds that Coulomb interactions suppress superconducting coherence and reduce current precision, progressively eliminating violations of the quantum thermodynamic uncertainty bound.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2410.23352v2": {
+    "Title": "Logic Gates from High-Efficiency Superconducting Diodes",
+    "Date": "2026-12-07T17:02:49Z",
+    "Quality_Filter": {
+      "fingerprint": "dbe36f97226f648da835cc9afdbb6966942b643db22a8970e68db00d225fea81",
+      "reject": false
+    },
+    "Finding_Summary": "Using near-perfect superconducting diodes with programmable polarity, the study finds that they realize compact Boolean logic gates (NOT, NOR, AND, OR, NAND) with cascading, without inductive loop architectures.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.11491v1": {
+    "Title": "Entangling two qubits with unequal couplings to a common cavity",
+    "Date": "2026-12-07T17:01:59Z",
+    "Quality_Filter": {
+      "fingerprint": "93bd69ab1099abb843bd2a77b00c565387459929353ec1f15ce4e187d75bce4f",
+      "reject": false
+    },
+    "Finding_Summary": "Using a detuning-compensation scheme applied to two tunable transmons with strongly unequal couplings, the study finds compensation raises the three-level average logical gate fidelity from 0.9523 to 0.9967 under weak loss.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2604.14952v2": {
+    "Title": "Fermi-Liquid versus 'Strange-Metal' Analyses of the Electrical Resistivity in a Quantum Critical Regime of the Unconventional Superconductor UTe$_2$",
+    "Date": "2026-12-07T15:54:15Z",
+    "Quality_Filter": {
+      "fingerprint": "a1cf54b80c58ed4cf0dcf0a2d1c79e37b64ee02de043da2659021bdcd28592e8",
+      "reject": false
+    },
+    "Finding_Summary": "Using fits of electrical resistivity data from two UTe₂ samples in tilted magnetic fields, the study finds Tⁿ fits yield non-physical negative residual resistivities, so the Tⁿ laws cannot be extrapolated to zero temperature.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2609.10062v2": {
+    "Title": "Non-equilibrium dissipative stabilization of s- and d-wave superconductivity",
+    "Date": "2026-12-07T14:59:20Z",
+    "Quality_Filter": {
+      "fingerprint": "94ae528481227dc51608e9a8019bb76127beec3738680ee46840b0cbf649cc83",
+      "reject": false
+    },
+    "Finding_Summary": "Using a nonequilibrium steady-state analysis of BCS superconductors coupled to two thermal baths breaking detailed balance, the study finds a nonthermal pairing gap, well described by a generalized Gibbs ensemble, for both s-wave and d-wave superconductors.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.11181v1": {
+    "Title": "Pressure-induced superconductivity in 2H-TaS$_2$ with dilute magnetic Mn intercalation",
+    "Date": "2026-12-07T14:26:09Z",
+    "Quality_Filter": {
+      "fingerprint": "99bc2d21f942a72c4864ecf4eec51ba979faf017fae866500c04ed70eecd3a37",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2606.21711v2": {
+    "Title": "Symmetry-enforced frustration as a route to chiral interband superconductivity in Kagome systems",
+    "Date": "2026-12-07T14:14:07Z",
+    "Quality_Filter": {
+      "fingerprint": "6592a98ace6fed03d224748a6f1c81aa8266dea6343a1888b2927d0c5307494c",
+      "reject": false
+    },
+    "Finding_Summary": "Using the extended t-J model on the Kagome lattice, the study finds that near-degeneracy of p- and m'-type van Hove singularities drives phase frustration that stabilizes a chiral interband pairing state.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2606.25511v2": {
+    "Title": "Preparing two-mode magnonic Schrödinger cat states in a cavity-magnon-qubit system",
+    "Date": "2026-12-07T13:45:00Z",
+    "Quality_Filter": {
+      "fingerprint": "6fb82b2d11762461f1cbe60a276e9b5d5881fec1913485ee557001277e0ba5e2",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.11006v1": {
+    "Title": "Néel-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids",
+    "Date": "2026-12-07T13:01:39Z",
+    "Quality_Filter": {
+      "fingerprint": "855ee4f4f57aa258e76c39919c24ab595bce5c168fdd556ffea8f21c8f8c4dff",
+      "reject": false
+    },
+    "Finding_Summary": "Using a two-dimensional d-wave altermagnet model with Rashba spin-orbit coupling and proximity-induced s-wave superconductivity, the study finds rotating the Néel vector changes the number of zero-energy edge crossings from two to four while the bulk Chern number is unchanged.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.10886v1": {
+    "Title": "Tunneling spectroscopy of proximitized metal phthalocyanines from nonequilibrium Green's functions",
+    "Date": "2026-12-07T11:45:31Z",
+    "Quality_Filter": {
+      "fingerprint": "300d8914ed04cc9669de8052a587663901a1eb8003eea2c7562c718f4d044081",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2603.06796v2": {
+    "Title": "Enhancing superconductivity using thermal bosons",
+    "Date": "2026-12-07T10:55:43Z",
+    "Quality_Filter": {
+      "fingerprint": "e4965794c43c4c6c9ab85bfd1660c806f6557bab534a57cc6fe3d1415b543d6e",
+      "reject": false
+    },
+    "Finding_Summary": "Using a self-consistent renormalization group approach, the study finds that coupling a superconductor to thermal bosons robustly increases the critical temperature, but this enhancement is suppressed near the unitary limit, so the intrinsic upper bound cannot be overcome.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.10645v1": {
+    "Title": "Bath-Engineering Technique for Non-Markovian Open Quantum Dynamics at Finite Temperatures",
+    "Date": "2026-12-07T09:02:00Z",
+    "Quality_Filter": {
+      "fingerprint": "bd7d75d472f5093fd94fece7656ac80c12f57f141ed4bab08a4f98089dc0a0d1",
+      "reject": true
+    }
   }
 }
