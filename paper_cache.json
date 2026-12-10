@@ -7897,5 +7897,138 @@
       "fingerprint": "bd7d75d472f5093fd94fece7656ac80c12f57f141ed4bab08a4f98089dc0a0d1",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.15430v1": {
+    "Title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+    "Date": "2026-12-09T18:30:19Z",
+    "Quality_Filter": {
+      "fingerprint": "85c1c0d84b3b6aea33e6b92662e4e7b5098351881f317364af67aac19d414cde",
+      "reject": false
+    },
+    "Finding_Summary": "Using multiscale magnetometry (SQUID, RMCD microscopy, and scanning NV microscopy), the study finds ferrimagnetism in single-crystalline flakes of a layered metal-organic framework, with spatially inhomogeneous magnetization reversal at the nanoscale.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.15371v1": {
+    "Title": "Thermalisation and vibrationally assisted electron transfer on a digital quantum computer",
+    "Date": "2026-12-09T17:47:08Z",
+    "Quality_Filter": {
+      "fingerprint": "2210ee8387ed9edb5aff10ff7e53002da24a7cad9cf1e0e3a77fe02d8e5cfccf",
+      "reject": false
+    },
+    "Finding_Summary": "Using an exact method to map baths between tree geometries, the study simulates a 60-mode thermal bath on a superconducting processor, separating broadband thermalisation from resonant transfer and frequency renormalisation.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2603.27397v5": {
+    "Title": "Benchmarking Quantum Computers via Protocols, Comparing Superconducting and Ion-Trap Quantum Technology",
+    "Date": "2026-12-09T17:36:43Z",
+    "Quality_Filter": {
+      "fingerprint": "e1c6e79c82d8e6081c1a6b8f3354d3d805babe28094d3c3487057578dc35612b",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.15267v1": {
+    "Title": "Shaping measurement back-action in online quantum reservoir computing",
+    "Date": "2026-12-09T16:36:30Z",
+    "Quality_Filter": {
+      "fingerprint": "a0ca0c5b56e385eb55f732018b41510dd535db4c7ab4b134783839b6b8e9be34",
+      "reject": false
+    },
+    "Finding_Summary": "Using an outcome-conditioned rotation protocol (tilted resets) on analog and digital quantum reservoirs, the study finds improved memory and processing performance, achieving about 2.5 times the memory capacity of phase damping at 10^4 shots.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2512.03797v2": {
+    "Title": "Proximity-induced superconductivity in magnetic topological insulator films",
+    "Date": "2026-12-09T16:08:55Z",
+    "Quality_Filter": {
+      "fingerprint": "4f693718829f4bb4adb5d9d074d129bf28c7c7afbf1f496bcff973b0ee8a697f",
+      "reject": false
+    },
+    "Finding_Summary": "Using an analytical model with perturbative tunneling theory and a Dyson equation, the study finds that increasing magnetization enhances spin-polarized triplet and p-wave contributions to the induced superconducting order parameter in magnetic topological insulator thin films.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2605.11216v2": {
+    "Title": "Mean-field theory of superfluid-superconducting vortex states in the outer core of neutron stars",
+    "Date": "2026-12-09T16:08:28Z",
+    "Quality_Filter": {
+      "fingerprint": "73ae9e091ef28a217db81e72196d2050238530656946089b58ad29df59da417c",
+      "reject": false
+    },
+    "Finding_Summary": "Using an extended mean-field theory accounting for T_cp ≠ T_cn with pressure-dependent pairing gaps, the study finds that superfluid entrainment enlarges the neutron vortex core beyond the magnetic penetration depth, making the London approximation irrelevant throughout the outer core.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.15220v1": {
+    "Title": "Neural-network-assisted photon-number-resolving detection of nanosecond optical pulses",
+    "Date": "2026-12-09T16:07:41Z",
+    "Quality_Filter": {
+      "fingerprint": "8d272a92c3797a0abafc91689286bf7648d21aae5f7caca35396ae21733036b0",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.15130v1": {
+    "Title": "Disentangling the Origin of the Gap Structure in Fluctuation-Driven Superconductors",
+    "Date": "2026-12-09T15:15:59Z",
+    "Quality_Filter": {
+      "fingerprint": "b5093f8378eba74b0d9c69d414e9714f3a41f8b20c0417cabfce4e835f2aa222",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.12763v2": {
+    "Title": "Invariant Subspaces and Phase Rigidity in a Superatom Ring",
+    "Date": "2026-12-09T14:49:47Z",
+    "Quality_Filter": {
+      "fingerprint": "0bb4d3f7f3eb4b3e070f64d628f3f67175b95e0db791cebdb69ff500435b37f4",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2611.17089v2": {
+    "Title": "Development of a Cryogenic Anti-Coincidence System Based on Scintillating Crystals Read Out with Kinetic Inductance Detectors for BULLKID-DM",
+    "Date": "2026-12-09T14:20:58Z",
+    "Quality_Filter": {
+      "fingerprint": "158d47e78f79f7b275ec87c30e110973ae2c5ea4a5943269b5f435e17e99e084",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2605.10101v2": {
+    "Title": "Correlation-Driven Fermiology Reconstruction, Pairing Crossover and Nodal-to-Nodeless Gap Evolution in Bilayer Nickelate La$_3$Ni$_2$O$_7$",
+    "Date": "2026-12-09T12:24:49Z",
+    "Quality_Filter": {
+      "fingerprint": "3c4a96b344d82e10f150b0f9961b60e6e3ed203d1521bb0155aa7a38b1d21107",
+      "reject": false
+    },
+    "Finding_Summary": "Using TDVP-based quantum cluster methods and large-scale DMRG calculations on a bilayer two-orbital Hubbard model, the study finds that electronic correlations shift the γ band below the Fermi level and drive a crossover from d_z²-dominated to d_x²-y²-dominated interlayer pairing, with the suppressed γ pocket not destroying superconductivity.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.14810v2": {
+    "Title": "Electronic structure and magnetic correlations in the epitaxially strained bilayer nickelate La$_3$Ni$_2$O$_{7}$",
+    "Date": "2026-12-09T10:02:03Z",
+    "Quality_Filter": {
+      "fingerprint": "e1df9ed6668e148ae83d7c2b3f618cd835735f5c9a8c66a2d452160762128612",
+      "reject": false
+    },
+    "Finding_Summary": "Using DFT+dynamical mean-field theory, the study finds that at about -4% compressive strain a Lifshitz transition removes the γ Fermi surface sheet and sharply decreases magnetic correlations, implying superconductivity suppression.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.00840v2": {
+    "Title": "Three-Dimensional FDTD Simulation of Superconducting Terahertz Emitters Using an Effective Medium Approximation",
+    "Date": "2026-12-09T09:57:32Z",
+    "Quality_Filter": {
+      "fingerprint": "fd0595c5ecda0074a40bdbe365a7fad993fb7d4749c69eb6729d885ffbcf425f",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.14505v1": {
+    "Title": "Grover's Algorithm at Thirty: From Oracle Queries to Verified Answers",
+    "Date": "2026-12-09T07:46:48Z",
+    "Quality_Filter": {
+      "fingerprint": "e05234a7984a3500185179fd222c7155f5bfd1822378b7e05a0821b0fcbe95f3",
+      "reject": true
+    }
   }
 }
