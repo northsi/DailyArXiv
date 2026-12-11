@@ -8030,5 +8030,152 @@
       "fingerprint": "e05234a7984a3500185179fd222c7155f5bfd1822378b7e05a0821b0fcbe95f3",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.17190v1": {
+    "Title": "Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers",
+    "Date": "2026-12-10T17:49:09Z",
+    "Quality_Filter": {
+      "fingerprint": "55026d9a0eb739005c5c7898f3e3df4d16d6ffe17c28eacb83e1f909af22b0b4",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.17134v1": {
+    "Title": "Correlated disorder as the microscopic mechanism of subgap absorption in superconductors",
+    "Date": "2026-12-10T17:14:40Z",
+    "Quality_Filter": {
+      "fingerprint": "708b0a05a96e33a03e3f74fbc1e01e8cce84d6b5cd6b9c67ddef9e1b8fb5b5e5",
+      "reject": false
+    },
+    "Finding_Summary": "Using microscopic calculations and a combined correlated–uncorrelated disorder model, the study finds that spatial correlations of disorder, not superconducting inhomogeneity alone, produce subgap optical absorption by creating extended regions of suppressed superconductivity hosting low-energy quasiparticle states.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.16927v1": {
+    "Title": "Braiding eigenvalues around a third-order exceptional point on superconducting quantum computers",
+    "Date": "2026-12-10T15:25:39Z",
+    "Quality_Filter": {
+      "fingerprint": "94278b1e4f2c8d09f68384b6e70ebc341b3bdf438963eb69389b54224f9609dd",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2606.29470v4": {
+    "Title": "Orbital-Selective Diagonal-Gap Test of Pairing in La$_3$Ni$_2$O$_7$",
+    "Date": "2026-12-10T15:01:02Z",
+    "Quality_Filter": {
+      "fingerprint": "680b0568ee6576f76d5168fefaa35913137367a0134743d613d93a3a5639f9f8",
+      "reject": false
+    },
+    "Finding_Summary": "Using a symmetry-based analysis of ARPES, STM, and Raman spectra, the study finds that a pairing state including an appreciable intrinsic interlayer d_{x²−y²}-orbital pairing component can have a nearly isotropic, nodeless gap on all Fermi pockets, consistent with the data.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.40890v2": {
+    "Title": "Unlocking scalable manufacturing of high-performance integrated electro-optic circuits via substrate engineering",
+    "Date": "2026-12-10T14:47:46Z",
+    "Quality_Filter": {
+      "fingerprint": "25b1ea7effac7ae869be8aca580d34923fa129958f564573405f1d556fe65a28",
+      "reject": false
+    },
+    "Finding_Summary": "Using a photonic trap-rich lithium-tantalate-on-insulator platform combining carrier-trapping silicon with a hydrogen-free buried oxide, the study finds ultralow optical losses, broader modulator bandwidths, and lower electro-optic comb drive power by overcoming plasma-induced microwave loss.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2601.11714v2": {
+    "Title": "Experimental observation of dynamical blockade between transmon qubits via ZZ interaction engineering",
+    "Date": "2026-12-10T14:42:05Z",
+    "Quality_Filter": {
+      "fingerprint": "bf8663f980815c0743b76ec1e838933f3a6ab236f531d067d8afd8606a29c698",
+      "reject": false
+    },
+    "Finding_Summary": "Using capacitively engineered superconducting transmon qubits with varied frequency detuning, the study finds cross-Kerr ZZ interaction strengths from 10 MHz up to 350 MHz and demonstrates dynamical blockade at 19 MHz.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2607.15990v2": {
+    "Title": "Phase-controlled quasi-bound states in the continuum and thermoelectric enhancement in Majorana-quantum-dot nanostructures",
+    "Date": "2026-12-10T14:17:04Z",
+    "Quality_Filter": {
+      "fingerprint": "507ecfd817e811f5ce79ed58bfc40b14c1984510664ae0bda1e82ad42a63e8c4",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.16812v1": {
+    "Title": "Evidence for an Intrinsic Full Superconducting Gap with Finite In-Gap Spectral Weight in Kagome CsV$_3$Sb$_5$",
+    "Date": "2026-12-10T14:12:10Z",
+    "Quality_Filter": {
+      "fingerprint": "f4b679b80ecf8de7278818fa4f4e08fa38390e90fb19025699477107eaae740e",
+      "reject": false
+    },
+    "Finding_Summary": "Using scanning tunneling microscopy at 5 mK on clean CsV₃Sb₅ (RRR 323), the study finds a flat, U-shaped nodeless gap with zero-bias conductance of 4.5% and no signature of bidirectional 4×4 charge order.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.16912v2": {
+    "Title": "Symmetry-Controlled Criticality and Zeno Localization in a Monitored Quasiperiodic Superconductor",
+    "Date": "2026-12-10T13:11:25Z",
+    "Quality_Filter": {
+      "fingerprint": "9493fb591db20e5f5a0dc9154ed27ee1566a3e7458dc455439ee56ac0bc078bb",
+      "reject": false
+    },
+    "Finding_Summary": "Using quantum state diffusion simulations with topological entanglement entropy as a probe, the study finds a transition between a critical phase with (ln L)^2 entanglement scaling and an area-law phase, absent in the clean limit.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.16668v1": {
+    "Title": "Learning Target-Equivalent Noise Channels with Applications in Hamiltonian Simulation",
+    "Date": "2026-12-10T12:42:34Z",
+    "Quality_Filter": {
+      "fingerprint": "fde7c1789ca10dd11e39633512485299b088a361c16b9249b055d6e389824309",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.16620v1": {
+    "Title": "Andreev Spectroscopy via Higher Levels of a Superconducting Gatemon Qubit",
+    "Date": "2026-12-10T12:07:40Z",
+    "Quality_Filter": {
+      "fingerprint": "30406d58398c31cf7ad4efda781639807ee01bd0408c221be098b65705c4495f",
+      "reject": false
+    },
+    "Finding_Summary": "Using multilevel spectroscopy of a gate-tunable semiconductor weak-link qubit, the study finds smoothly evolving channel trajectories and predominantly sequential channel opening under electrostatic gating.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.16589v1": {
+    "Title": "Josephson Solitonic Insulator in Tl$_2$Ba$_2$CuO$_{6+δ}$",
+    "Date": "2026-12-10T11:47:01Z",
+    "Quality_Filter": {
+      "fingerprint": "f3c09760a4cd09f78b97b73f294e1a3d6589e4f65f360fae5f6fe0ac515a0aaa",
+      "reject": false
+    },
+    "Finding_Summary": "Using magnetotransport measurements on Tl₂Ba₂CuO_{6+δ}, the study finds an insulator-like Josephson solitonic state in which dc resistance rises up to twenty times its T_c value under fields aligned within 0.2° of the CuO₂ planes.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2607.00172v3": {
+    "Title": "Superconducting Spiral Inductors for RF Reflectometry: Operation at Elevated Temperatures and Magnetic Fields",
+    "Date": "2026-12-10T11:30:53Z",
+    "Quality_Filter": {
+      "fingerprint": "dc8c4519fd478c4872935f753523ce31841de6dc199ea1569f1caf1859a0d368",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2503.13351v2": {
+    "Title": "Enhanced anomalous Hall effect in the topological Kagome metal Cs(V$_{1-x}$Mn$_x$)$_3$Sb$_5$",
+    "Date": "2026-12-10T11:22:19Z",
+    "Quality_Filter": {
+      "fingerprint": "4d398b393b7730d8fcd1d4ded5624aec249d40f330ff25d2a23cbfddc0682afb",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.16409v1": {
+    "Title": "System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks",
+    "Date": "2026-12-10T09:25:22Z",
+    "Quality_Filter": {
+      "fingerprint": "9b036211d97b889a6ae4b3c7684d89f8dde3c4025426ee77689a2ae0354e25bf",
+      "reject": false
+    },
+    "Finding_Summary": "Using fidelity benchmarking with only q uncharacterized settings for any q-colorable graph state, the study finds that certifying genuine multipartite multilevel entanglement and steering beyond classical mimicry requires settings independent of node count.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
