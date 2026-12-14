@@ -8177,5 +8177,155 @@
     "Finding_Summary": "Using fidelity benchmarking with only q uncharacterized settings for any q-colorable graph state, the study finds that certifying genuine multipartite multilevel entanglement and steering beyond classical mimicry requires settings independent of node count.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18941v1": {
+    "Title": "Homogeneity of the mixed-state microwave surface impedance and vortex physics in REBCO coated conductors",
+    "Date": "2026-12-11T18:08:53Z",
+    "Quality_Filter": {
+      "fingerprint": "c08666b8736eaf7f5853e34536355bacda43eeaca7c1318e0cdbb12a394d4d07",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.18925v1": {
+    "Title": "Gray Soliton Lattice Emerging from the Helical State of Rashba Superconductors",
+    "Date": "2026-12-11T17:59:29Z",
+    "Quality_Filter": {
+      "fingerprint": "7b9d52c7b61021bc21d49ce6b9cade547ce380f2a64e1768be51bd88aa45640f",
+      "reject": false
+    },
+    "Finding_Summary": "Using fully self-consistent quasiclassical calculations, the study finds that the stripe state near its low-field boundary forms a lattice of gray solitons embedded in the helical state, with a first-order transition driven by attractive soliton interactions.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18907v1": {
+    "Title": "Soft point-contact spectroscopy of the superconducting gap in WBe$_2$",
+    "Date": "2026-12-11T17:43:57Z",
+    "Quality_Filter": {
+      "fingerprint": "a54c668896e7b83c5ee24339334d9cd48b3b4d635b8f75066e2b6e490a3e5e6b",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2501.05192v2": {
+    "Title": "On the calculation of higher-order pressure derivatives in thermal field theories",
+    "Date": "2026-12-11T16:14:11Z",
+    "Quality_Filter": {
+      "fingerprint": "866109e52a45943b1f7be8751d4757e6e47ffa2b9a91478cbf143b0347664048",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.18730v1": {
+    "Title": "PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures",
+    "Date": "2026-12-11T15:55:29Z",
+    "Quality_Filter": {
+      "fingerprint": "776e8509243365cd4b8c8c2d2ba882a9ae582e4ec27595187d43480f3f0875b6",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2603.13460v3": {
+    "Title": "Characterization of Radiation-Induced Errors in Superconducting Qubits Protected with Various Gap-Engineering Strategies",
+    "Date": "2026-12-11T15:48:38Z",
+    "Quality_Filter": {
+      "fingerprint": "3e9a70c59135e1b35ea0f3ee123754e959bf634babd0a42d3622ce1e3ffc69f1",
+      "reject": false
+    },
+    "Finding_Summary": "Using transmon qubit arrays exposed to alpha-particle and electron radiation, the study finds that greater gap engineering at the Josephson junction reduces the severity of correlated T1 errors.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18673v1": {
+    "Title": "Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids",
+    "Date": "2026-12-11T15:20:50Z",
+    "Quality_Filter": {
+      "fingerprint": "3d4b3befd846ecdb00e80b06d91a9140e8986ae0500c70f7686c2a7f0c96e05c",
+      "reject": false
+    },
+    "Finding_Summary": "Using density matrix renormalization group calculations on a square-lattice spin model, the study finds evidence for transverse Néel order at finite polarization, supporting anyon-induced antiferromagnetism.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18622v1": {
+    "Title": "Quantum Fisher Information of Atomic Josephson Junctions from Microwave Admittance",
+    "Date": "2026-12-11T14:54:11Z",
+    "Quality_Filter": {
+      "fingerprint": "078ded8f40504f46e486945d5c2c1751388bbc0d866c8de32524214a85c34b98",
+      "reject": false
+    },
+    "Finding_Summary": "Using a theory of phase quantum Fisher information for flux-biased superconducting junctions, the study finds that QFI, inductive response, and zero-point current noise are successive frequency moments of the microwave absorption spectrum.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18579v1": {
+    "Title": "Effective action of the $Γ$-subsystem of the Ising superconductor",
+    "Date": "2026-12-11T14:27:14Z",
+    "Quality_Filter": {
+      "fingerprint": "94a6e3d6c549e9f7c8414ec41ad8627f99811a7cf296a57e3effe61bcce392d2",
+      "reject": false
+    },
+    "Finding_Summary": "Using an effective action for the Γ-subsystem of an Ising superconductor including triplet and singlet interactions, the study finds a Bardasis-Schrieffer-like collective mode with frequency below the superconducting gap.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18517v1": {
+    "Title": "A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips",
+    "Date": "2026-12-11T13:49:49Z",
+    "Quality_Filter": {
+      "fingerprint": "4422e1cbd3085761c7600faa99264e8077f69b5ccaaea08b81557a4806486085",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.18435v1": {
+    "Title": "Universal $π/2$ composite pulses",
+    "Date": "2026-12-11T12:41:44Z",
+    "Quality_Filter": {
+      "fingerprint": "c1da0231acbc93f1b54e2a53f5a822ec02711143413a75fa39d88c0b5cb5c71f",
+      "reject": false
+    },
+    "Finding_Summary": "Using universal composite-pulse sequences implemented on a 20-qubit superconducting processor, the study finds greatly enhanced tolerance of equal-population transfer to Rabi-frequency and detuning errors.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2609.11508v2": {
+    "Title": "Joint Mitigation of Algorithmic and Physical Errors in Noisy Hamiltonian Simulation",
+    "Date": "2026-12-11T11:19:54Z",
+    "Quality_Filter": {
+      "fingerprint": "16ae80b7d0ec8c21c89b31004c7d0e92a6c97fa51a7060fdb01e15b03ee0c80a",
+      "reject": false
+    },
+    "Finding_Summary": "Using a joint extrapolation strategy linking per-layer noise strength to Trotter step size, the study finds that a single Richardson extrapolation cancels leading Trotter and physical-noise errors with only constant asymptotic overhead.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2505.11333v2": {
+    "Title": "Scattering crossover in the d-wave-like superconductor (TMTSF)2ClO4 studied by specific heat measurements",
+    "Date": "2026-12-11T10:51:08Z",
+    "Quality_Filter": {
+      "fingerprint": "74a81f589dbcf695bbea4cf6eee52f7a134558b903ca944016329c18874f3d0c",
+      "reject": false
+    },
+    "Finding_Summary": "Using electronic specific-heat measurements under various cooling rates, the study finds that ClO4 randomness acts as Born-limit pair breakers in (TMTSF)2ClO4, supporting nodal d-wave-like pairing.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18186v1": {
+    "Title": "Quantum-geometric fingerprint of superconducting Lifshitz transition",
+    "Date": "2026-12-11T09:02:13Z",
+    "Quality_Filter": {
+      "fingerprint": "36559dc58edd6385430f1218199fb9f4a549ca6a1097bfc853be5ad0d1edd7c2",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Bogoliubov–de Gennes solution for both bands on a checkerboard lattice, the study finds a superconducting Lifshitz mass at the M point and a Chern-number-two chiral phase occupying a half-disk in filling–pairing space.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2601.11714v3": {
+    "Title": "Experimental observation of dynamical blockade between transmon qubits via ZZ interaction engineering",
+    "Date": "2026-12-11T08:58:26Z",
+    "Quality_Filter": {
+      "fingerprint": "bf8663f980815c0743b76ec1e838933f3a6ab236f531d067d8afd8606a29c698",
+      "reject": false
+    },
+    "Finding_Summary": "Using capacitively engineered transmon qubits with varied detuning, the study finds cross-Kerr ZZ interaction strengths from 10 to 350 MHz and demonstrates dynamical blockade at 19 MHz.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
