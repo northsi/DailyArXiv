@@ -8327,5 +8327,153 @@
     "Finding_Summary": "Using capacitively engineered transmon qubits with varied detuning, the study finds cross-Kerr ZZ interaction strengths from 10 to 350 MHz and demonstrates dynamical blockade at 19 MHz.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22740v1": {
+    "Title": "Josephson diode effect and $4π$-periodic pure spin supercurrent in $p_x$-wave triplet superconductor/$p$-wave magnet junctions",
+    "Date": "2026-12-14T17:26:12Z",
+    "Quality_Filter": {
+      "fingerprint": "662d95c4a5ee047515eb02663b738ac51faa637efb6d8c5f3a9516846da77963",
+      "reject": false
+    },
+    "Finding_Summary": "Using Bogoliubov–de Gennes scattering formalism in the short-junction limit, the study finds that combined inversion and time-reversal breaking produces a robust Josephson diode effect with efficiency of about 20%.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.30598v2": {
+    "Title": "Quadratic pair-breaking absorption edge from Anderson localization in a superconducting wire",
+    "Date": "2026-12-14T17:01:30Z",
+    "Quality_Filter": {
+      "fingerprint": "27d62e2ebfb6dc6c8b5872fa31a053ac53cb6bd59524294786a966ec9e75ed10",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Nambu-space extension of the Berezinskii diagram technique resumming elastic impurity scattering to all orders, the study finds that Anderson localization replaces the linear Mattis-Bardeen onset with a quadratic Mott absorption edge.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22678v1": {
+    "Title": "Plasmons and quantum geometry in superconducting flat-band systems",
+    "Date": "2026-12-14T16:53:41Z",
+    "Quality_Filter": {
+      "fingerprint": "61ef3e1b61119c9bd33a5781ac3f13cddd63de747fe652e6f99f14a82562ebb6",
+      "reject": false
+    },
+    "Finding_Summary": "Using the full current-current response function with full momentum-dependent wave-function overlaps and vector-potential-dependent pairing, the study finds lossless superconducting-state plasmons in isolated flat bands whose spectral weight is governed by the quantum metric.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2508.21127v3": {
+    "Title": "Exact models of chiral flat-band superconductors",
+    "Date": "2026-12-14T16:27:38Z",
+    "Quality_Filter": {
+      "fingerprint": "2f1c1805b5a9b060ca70830c1a8301b911e1a72abb64fc154f3d9832aef0d54f",
+      "reject": false
+    },
+    "Finding_Summary": "Using analytical variational upper bounds and numerical bootstrap lower bounds, the study finds that the superfluid stiffness is proportional to the attractive interaction scale in single-flavor flat-band models with opposite-parity orbital attraction.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.18673v2": {
+    "Title": "Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids",
+    "Date": "2026-12-14T16:08:20Z",
+    "Quality_Filter": {
+      "fingerprint": "3d4b3befd846ecdb00e80b06d91a9140e8986ae0500c70f7686c2a7f0c96e05c",
+      "reject": false
+    },
+    "Finding_Summary": "Using density matrix renormalization group calculations on a square-lattice spin model, the study finds evidence for transverse Néel order at finite polarization, supporting anyon-induced antiferromagnetism.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22532v1": {
+    "Title": "Machine-checked limits of topological qubits",
+    "Date": "2026-12-14T15:44:20Z",
+    "Quality_Filter": {
+      "fingerprint": "5ad3707e70e5684e45ff15125a062e17e5ed7b95298aa9f20a8088288816628e",
+      "reject": false
+    },
+    "Finding_Summary": "Using Lean-checked bounds from explicit physical premises evaluated with optimistic measured values, the study finds that purported topological qubits exceed the useful-protection limit by more than two orders of magnitude.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22522v1": {
+    "Title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
+    "Date": "2026-12-14T15:40:25Z",
+    "Quality_Filter": {
+      "fingerprint": "c4009c595f913688b51c270ee7997f5951045295e7495e7cd695f5a6b1179146",
+      "reject": false
+    },
+    "Finding_Summary": "Using a 36-qubit superconducting processor, the study demonstrates transversal Clifford, shift-automorphism, and fold-Hadamard logical gates on a distance-4 bivariate bicycle code encoding four logical qubits.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22484v1": {
+    "Title": "Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se",
+    "Date": "2026-12-14T15:26:55Z",
+    "Quality_Filter": {
+      "fingerprint": "3a0e382ebf62ea76055040778d313ad29269bf448e2cd3853fbdf3b062dbb414",
+      "reject": false
+    },
+    "Finding_Summary": "Using a closed-loop DFT and Heisenberg spin-model workflow, the study finds a mixed-dimer antiferromagnetic state and pronounced antiferromagnetic fluctuations near δ = 0.16 in Fe₁₊δSe.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.13500v2": {
+    "Title": "Quantifying the Relevance of Vertex Corrections for the Description of Layered Superconductors",
+    "Date": "2026-12-14T13:41:47Z",
+    "Quality_Filter": {
+      "fingerprint": "a4c4c380c60aa4c63596689c70651c143d7823a4f8a3d66402534b25341864f3",
+      "reject": false
+    },
+    "Finding_Summary": "Using a perturbative expansion around the leading eigenvalue of the linearized one-loop gap equation, the study finds that Migdal's theorem remains valid for two-dimensional phonon-mediated superconductors but can break down when the local Coulomb interaction is too large.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2603.05422v3": {
+    "Title": "Interleaved Benchmarking with Single-Qubit References",
+    "Date": "2026-12-14T13:02:43Z",
+    "Quality_Filter": {
+      "fingerprint": "3ce70c98749d8496fcc88cd721cf5bf6bbb2bd9d7e38bee0ee6a001ad8ddb123",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2607.00688v2": {
+    "Title": "Leakage Mobility and Passive Leakage Removal in Transmons with Tunable Couplers",
+    "Date": "2026-12-14T12:48:03Z",
+    "Quality_Filter": {
+      "fingerprint": "9adf9ab380f2b3f26fce5ba168bbe2a3ac898482c5bbe028e7bf0be24bd871ae",
+      "reject": false
+    },
+    "Finding_Summary": "Using numerical and analytical methods, the study finds that leakage hopping rates in tunable-coupler transmons can persist at about 10 MHz even when single-excitation exchange is cancelled.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2606.04608v3": {
+    "Title": "Correlated States in Quantum Dot Clusters Coupled to a Common Superconductor",
+    "Date": "2026-12-14T12:07:30Z",
+    "Quality_Filter": {
+      "fingerprint": "f021bdd7f4869400b96ee5b383cf9bfb836daf25a8871f95bd0dec034b2831aa",
+      "reject": false
+    },
+    "Finding_Summary": "Using a canonical transformation with exact methods, density matrix renormalization group, and fermionic neural-network variational Monte Carlo, the study finds a gapless intermediate regime in 1D and robust triplet ground states in 2D clusters.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22064v1": {
+    "Title": "CrB4: An Ambient-Pressure Candidate for Unconventional Superconductivity Promoted by Altermagnetic Spin Fluctuations",
+    "Date": "2026-12-14T11:55:38Z",
+    "Quality_Filter": {
+      "fingerprint": "7d3d7a4983a36aaa64df768137289abe61290f2d58d53629aa9e928c8a08a090",
+      "reject": false
+    },
+    "Finding_Summary": "Using first-principles calculations and a material-specific two-Cr, eight-orbital Wannier Hamiltonian, the study finds that orthorhombic CrB4 hosts an intra-unit-cell altermagnetic instability with a leading even-parity spin-singlet Ag extended-s-wave pairing state.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22014v1": {
+    "Title": "A Gravitational Ceiling in Quantum Computing",
+    "Date": "2026-12-14T11:19:55Z",
+    "Quality_Filter": {
+      "fingerprint": "b57e46ce35c983eaed11a8464858caf04b3ec29263ee4e10ddf23e12af7a0960",
+      "reject": true
+    }
   }
 }
