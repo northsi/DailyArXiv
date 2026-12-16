@@ -6,27 +6,16 @@ The subheadings represent search keywords. Only the most recent articles per key
 
 Results are displayed on this website after each scheduled update.
 
-Last update: 2026-12-16
+Last update: 2026-12-17
 
 ---
 
 ## 📋 Today's Overview
-*December 16, 2026*
+*December 17, 2026*
 
-### superconductivity OR superconducting (12 new today)
+### superconductivity OR superconducting (0 new today)
 
-1. **Plasmons and quantum geometry in superconducting flat-band systems**: Using a gauge-invariant mean-field theory with the full current-current response function, the study finds that isolated flat-band superconductors host lossless plasmons whose spectral weight is governed by the quantum metric and whose dispersion is significantly flattened.
-2. **Kinetic obstruction to pairing in the doped Kitaev-Heisenberg two-leg ladder**: Using density-matrix renormalization group (DMRG) on the hole-doped Kitaev-Heisenberg two-leg ladder, the study finds pairing tendencies only for t/K ≲ 0.65, with dominant superconducting correlations emerging in the doped rung-singlet region.
-3. **Same lattice constants, different bilayer: chemical and physical pressure in La$_2Ln$Ni$_2$O$_7$ films**: Using first-principles calculations at matched imposed lattice constants, the study finds that Y substitution makes the rock-salt block thinner and the bilayer thicker, lengthening the inner apical Ni-O bond by 0.032 Å, though it does not show this causes the missing superconducting onset.
-4. **Hierarchical learning of device noise from syndrome data**: Using a hierarchical fit of a non-Pauli device noise model to experimental syndrome shots, the study finds closer replication of device behaviour than a Pauli baseline across 13/13 experiments and out-of-distribution prediction in all 8 tested pairs.
-5. **Gigacount-per-second single-photon detection with sub-50-ps timing jitter using superconducting nanowires**: Using parallel-operated superconducting nanowires with memory-configurable readout and pole-zero compensation, the study finds 47 ps timing jitter at 1 Gcps aggregate count rate with 54.8% system detection efficiency, reaching 75.1% efficiency and 4.5 Gcps maximum.
-6. **Intrinsic two-dimensional Zak topological phases in $p$-wave magnets**: Using a symmetry analysis of p-wave magnets, the study finds that they form a semi-Dirac metallic state with a quantized anisotropic Zak phase and anti-helical edge states bound to the terminating sublattice.
-7. **Mesoscopic Coulomb oscillation amplitudes in ultra-thin InAs-Al nanowires**: Using Coulomb blockade oscillation measurements on InAs-Al nanowire superconducting islands, the study finds that open islands show enhanced oscillations with increasing conductance, indicating Andreev-reflection-induced mesoscopic Coulomb blockade.
-8. **Cryogenic Amplification, Sensing, and Frequency Mixing Using a Shunted Superconducting Heater Nanocryotron**: Using a Josephson junction-free thermally coupled, resistively shunted nanowire architecture, the study demonstrates current gain up to 18.4 and voltage-controlled oscillations at 3 K.
-9. **One-step circuits with gates for strongly coupled spins: a 16-spin fluorine NMR spectrum on 16 superconducting qubits**: Using a one-step superconducting-qubit circuit on 16 qubits, the study finds that it reproduces nearly all peaks of the exact fluorine-19 NMR spectrum of anti-3,5-difluoroheptane at about 450 two-qubit gates.
-10. **Reconfigurable Superconducting Logic for On-Chip Photon Coincidence Detection**: Using a bias-programmable logic gate based on three nanocryotrons operating at 4.2 K, the study demonstrates selectable AND, XOR, and OR functions with bit-error rates below 10⁻³.
-11. **Bipolarons and superconductivity in flat bands**: Using a staggered Lieb lattice model with electron-phonon coupling, the study finds that strong pairing correlations and bipolarons form in an ideal flat band, but superconductivity requires non-idealities such as band distortions or disorder.
-12. **Chiral $p$-Wave Superconductivity Proximate to a Fractional Chern Insulator and a Topological Charge Density Wave in a Moiré Chern Band**: Using exact diagonalization of a spin-polarized moiré Chern band in twisted MoTe₂ with short-range repulsion, the study finds pair binding over 0.7≲ν≲0.8 with chiral p-wave pairing correlations and finite superfluid stiffness.
+*No new papers passed screening today.*
 
 ---
 
