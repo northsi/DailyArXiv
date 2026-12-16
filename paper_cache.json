@@ -8475,5 +8475,161 @@
       "fingerprint": "b57e46ce35c983eaed11a8464858caf04b3ec29263ee4e10ddf23e12af7a0960",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.22678v2": {
+    "Title": "Plasmons and quantum geometry in superconducting flat-band systems",
+    "Date": "2026-12-15T18:43:52Z",
+    "Quality_Filter": {
+      "fingerprint": "f03615abfe7031720ba55d5d96705d7eb0b7d06f76d3acf03e0acb5d9d0e2078",
+      "reject": false
+    },
+    "Finding_Summary": "Using a gauge-invariant mean-field theory with the full current-current response function, the study finds that isolated flat-band superconductors host lossless plasmons whose spectral weight is governed by the quantum metric and whose dispersion is significantly flattened.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2603.12198v2": {
+    "Title": "Kinetic obstruction to pairing in the doped Kitaev-Heisenberg two-leg ladder",
+    "Date": "2026-12-15T17:57:55Z",
+    "Quality_Filter": {
+      "fingerprint": "a6405c8d992a61faba70683db93f21839636be8ce6ba76c44ba9a95e9d7ccbf5",
+      "reject": false
+    },
+    "Finding_Summary": "Using density-matrix renormalization group (DMRG) on the hole-doped Kitaev-Heisenberg two-leg ladder, the study finds pairing tendencies only for t/K ≲ 0.65, with dominant superconducting correlations emerging in the doped rung-singlet region.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.24803v1": {
+    "Title": "Numerical Study of Bulk Superconducting Magnet-Guided Magnetic Catheters for Deep-Body Interventions",
+    "Date": "2026-12-15T16:23:31Z",
+    "Quality_Filter": {
+      "fingerprint": "a4b709b118f2d851069e03b35395a971cef1b0db821b7d4102a03fb369454487",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.24783v1": {
+    "Title": "Same lattice constants, different bilayer: chemical and physical pressure in La$_2Ln$Ni$_2$O$_7$ films",
+    "Date": "2026-12-15T16:15:10Z",
+    "Quality_Filter": {
+      "fingerprint": "1ceab79a94175f9d99048ad71752c97c9be9c29e5910dce385d4f61a73ecbf95",
+      "reject": false
+    },
+    "Finding_Summary": "Using first-principles calculations at matched imposed lattice constants, the study finds that Y substitution makes the rock-salt block thinner and the bilayer thicker, lengthening the inner apical Ni-O bond by 0.032 Å, though it does not show this causes the missing superconducting onset.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.24639v1": {
+    "Title": "Hierarchical learning of device noise from syndrome data",
+    "Date": "2026-12-15T15:10:02Z",
+    "Quality_Filter": {
+      "fingerprint": "1ef1d67d91e3d043eb4f644bdb24c450bb29fb904d8a9a7d1c0def2321908fea",
+      "reject": false
+    },
+    "Finding_Summary": "Using a hierarchical fit of a non-Pauli device noise model to experimental syndrome shots, the study finds closer replication of device behaviour than a Pauli baseline across 13/13 experiments and out-of-distribution prediction in all 8 tested pairs.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.24586v1": {
+    "Title": "Characterization of superconducting grains with Tc \\sim 350K sorted by magnetic field separation: X-Rays diffraction, Raman and magnetic field effect",
+    "Date": "2026-12-15T14:42:32Z",
+    "Quality_Filter": {
+      "fingerprint": "c48d37821f2683f4983f1b2617c5f125c8d7e644e7c7d6b8cde0858265f99ca7",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.24573v1": {
+    "Title": "Gigacount-per-second single-photon detection with sub-50-ps timing jitter using superconducting nanowires",
+    "Date": "2026-12-15T14:37:37Z",
+    "Quality_Filter": {
+      "fingerprint": "c169d712eb6f7edb75d554e2132f8a05aa5334657f578c4867c13ee98cbf2778",
+      "reject": false
+    },
+    "Finding_Summary": "Using parallel-operated superconducting nanowires with memory-configurable readout and pole-zero compensation, the study finds 47 ps timing jitter at 1 Gcps aggregate count rate with 54.8% system detection efficiency, reaching 75.1% efficiency and 4.5 Gcps maximum.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.24337v1": {
+    "Title": "Intrinsic two-dimensional Zak topological phases in $p$-wave magnets",
+    "Date": "2026-12-15T12:09:27Z",
+    "Quality_Filter": {
+      "fingerprint": "d394f6c1ac49a9be8ff88797648e58f5636db0be6d1d271974e32c132ed125bf",
+      "reject": false
+    },
+    "Finding_Summary": "Using a symmetry analysis of p-wave magnets, the study finds that they form a semi-Dirac metallic state with a quantized anisotropic Zak phase and anti-helical edge states bound to the terminating sublattice.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2505.07593v2": {
+    "Title": "Mesoscopic Coulomb oscillation amplitudes in ultra-thin InAs-Al nanowires",
+    "Date": "2026-12-15T11:30:01Z",
+    "Quality_Filter": {
+      "fingerprint": "24e69b0a4fa5497ddb08b4ccbae0bde9581f769dbfffe67e943dcbcc551a5494",
+      "reject": false
+    },
+    "Finding_Summary": "Using Coulomb blockade oscillation measurements on InAs-Al nanowire superconducting islands, the study finds that open islands show enhanced oscillations with increasing conductance, indicating Andreev-reflection-induced mesoscopic Coulomb blockade.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.24161v1": {
+    "Title": "Cryogenic Amplification, Sensing, and Frequency Mixing Using a Shunted Superconducting Heater Nanocryotron",
+    "Date": "2026-12-15T10:17:57Z",
+    "Quality_Filter": {
+      "fingerprint": "23d6e427440c253b52b2b3cae4ed3580947948d224d86014b955439820507bce",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Josephson junction-free thermally coupled, resistively shunted nanowire architecture, the study demonstrates current gain up to 18.4 and voltage-controlled oscillations at 3 K.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.24107v1": {
+    "Title": "One-step circuits with gates for strongly coupled spins: a 16-spin fluorine NMR spectrum on 16 superconducting qubits",
+    "Date": "2026-12-15T09:44:39Z",
+    "Quality_Filter": {
+      "fingerprint": "35db442a65bc6737ea52c55c59b1d7ada60da911d67d41f9703950ca09fef748",
+      "reject": false
+    },
+    "Finding_Summary": "Using a one-step superconducting-qubit circuit on 16 qubits, the study finds that it reproduces nearly all peaks of the exact fluorine-19 NMR spectrum of anti-3,5-difluoroheptane at about 450 two-qubit gates.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2604.22101v4": {
+    "Title": "Reconfigurable Superconducting Logic for On-Chip Photon Coincidence Detection",
+    "Date": "2026-12-15T09:13:05Z",
+    "Quality_Filter": {
+      "fingerprint": "5d9f524bf7892aafb3693a31b48d42ce36a3ed8d121f54c9f2e633275bdf3469",
+      "reject": false
+    },
+    "Finding_Summary": "Using a bias-programmable logic gate based on three nanocryotrons operating at 4.2 K, the study demonstrates selectable AND, XOR, and OR functions with bit-error rates below 10⁻³.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.08308v2": {
+    "Title": "Bipolarons and superconductivity in flat bands",
+    "Date": "2026-12-15T09:12:26Z",
+    "Quality_Filter": {
+      "fingerprint": "48e3268150535e4db6ff872d8d564a09dcc06e2a4cd67aa87442f53c772e115c",
+      "reject": false
+    },
+    "Finding_Summary": "Using a staggered Lieb lattice model with electron-phonon coupling, the study finds that strong pairing correlations and bipolarons form in an ideal flat band, but superconductivity requires non-idealities such as band distortions or disorder.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2610.40469v2": {
+    "Title": "Chiral $p$-Wave Superconductivity Proximate to a Fractional Chern Insulator and a Topological Charge Density Wave in a Moiré Chern Band",
+    "Date": "2026-12-15T09:00:50Z",
+    "Quality_Filter": {
+      "fingerprint": "775ccb81d7febf8d02c3913ffc2869dcceb93502855a55c50dbfbb417148b861",
+      "reject": false
+    },
+    "Finding_Summary": "Using exact diagonalization of a spin-polarized moiré Chern band in twisted MoTe₂ with short-range repulsion, the study finds pair binding over 0.7≲ν≲0.8 with chiral p-wave pairing correlations and finite superfluid stiffness.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2606.12104v2": {
+    "Title": "Proximity-induced unconventional superconductivity and chiral topological phases in twisted graphene/NbSe$_2$ van der Waals heterostructure",
+    "Date": "2026-12-15T08:59:49Z",
+    "Quality_Filter": {
+      "fingerprint": "5c4a2624291d7e64e86d3d989f0b881fc44ec3ec03d07eaed62aba7a94380de6",
+      "reject": true
+    }
   }
 }
