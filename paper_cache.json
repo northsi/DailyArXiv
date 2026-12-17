@@ -8631,5 +8631,147 @@
       "fingerprint": "5c4a2624291d7e64e86d3d989f0b881fc44ec3ec03d07eaed62aba7a94380de6",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.27230v1": {
+    "Title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
+    "Date": "2026-12-16T18:59:56Z",
+    "Quality_Filter": {
+      "fingerprint": "7fbb7aeb41f24ee42122ee5cdc107710afa1d9e65b6e840dcb31298bd1833f34",
+      "reject": false
+    },
+    "Finding_Summary": "Using large-scale numerical simulations combined with analytical theory, the study finds a crossover between extended and tightly bound pairs governed by an emergent resonance between magnetic-polaron and tightly bound dopant pairing channels in Hubbard and t-J models.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.27789v2": {
+    "Title": "Scaling Alternating-Bias-Assisted Annealing for Precision Transmon Frequency Targeting on Superconducting Quantum Processors",
+    "Date": "2026-12-16T18:33:19Z",
+    "Quality_Filter": {
+      "fingerprint": "9cc7e8cf5751f0c81f4d8182d95c71a95b96bad26b41651c4f3aab94f0646c99",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.27094v1": {
+    "Title": "Interplay of proximity-induced superconductivity and heating in multi-terminal topological insulator-superconductor hybrids",
+    "Date": "2026-12-16T18:08:25Z",
+    "Quality_Filter": {
+      "fingerprint": "771ed618c59bf8929e5fba432040c0e0a8a3391f7b13610e87a059c4694cf646",
+      "reject": false
+    },
+    "Finding_Summary": "Using multiterminal hybrid junctions of selectively grown topological-insulator nanoribbons with ultra-high-vacuum lithography and a self-consistent three-terminal transport model, the study finds nonlocal conductance features consistent with competing crossed Andreev reflection and elastic co-tunnelling.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.27090v1": {
+    "Title": "Bulk superconducting gap and pair-breaking excitation in bilayer nickelates",
+    "Date": "2026-12-16T18:06:39Z",
+    "Quality_Filter": {
+      "fingerprint": "6b696fc7ab92bc728b6eddb4b29f431ecac2872a85f115f02bbfbdeeb263a6f4",
+      "reject": false
+    },
+    "Finding_Summary": "Using polarized electronic Raman scattering on pressurized La₂SmNi₂O₇ single crystals, the study finds the bulk pair-breaking peak at 2Δ≈23–25 meV emerges only near the diamagnetic transition, about 30 K below the resistive onset.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2605.03946v4": {
+    "Title": "Pseudomode Reduction of Nonlinear Superconducting Circuits",
+    "Date": "2026-12-16T17:40:03Z",
+    "Quality_Filter": {
+      "fingerprint": "86c4a550403f5bf3358d8ae7783617f79023568a5563992f60cf7103ed3f5a56",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.26828v1": {
+    "Title": "Robust accidental near-degeneracy as a route to time-reversal-symmetry-breaking superconductivity",
+    "Date": "2026-12-16T15:47:40Z",
+    "Quality_Filter": {
+      "fingerprint": "90ccc1c971db5d8f1961213775882521ffb82e71713af1fd0620ca762ed0197e",
+      "reject": false
+    },
+    "Finding_Summary": "Using a two-orbital square-lattice model and first-principles calculations for Sr₂RuO₄, the study finds an approximate symmetry produces robust near-degeneracy between extended-s′ and d_{x²−y²} pairing states without fine-tuning.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.26636v1": {
+    "Title": "Global driving of superconducting qubits through a shared control line",
+    "Date": "2026-12-16T14:22:35Z",
+    "Quality_Filter": {
+      "fingerprint": "0510c2c0fdc3c2d7be6139583ee3fad067dfbab48817a0c2a4298e617097c097",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2608.18861v2": {
+    "Title": "Predicting critical temperature in quantum simulators for high-$T_c$ superconductivity: the matrix product state plus mean field approach",
+    "Date": "2026-12-16T12:50:45Z",
+    "Quality_Filter": {
+      "fingerprint": "ed08db1948d922173ac15171e977974f08657e52d12b2fd9e016126fffc0e0ad",
+      "reject": false
+    },
+    "Finding_Summary": "Using matrix product state plus mean field theory for fermions, the study finds that 2D mixed-dimensional models with anisotropic tunneling may enter a high-Tc superconducting phase.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.26489v1": {
+    "Title": "Symmetry Selection Rules for Atomic-Scale Josephson Tunneling in Unconventional Superconductors",
+    "Date": "2026-12-16T12:38:07Z",
+    "Quality_Filter": {
+      "fingerprint": "1807643d1b1c6c542e5a0b968025a9535c02fa3fd3c1601c0cfa60df16d48c17",
+      "reject": false
+    },
+    "Finding_Summary": "Using a symmetry-based theoretical framework for Josephson tunneling, the study finds selection rules that enforce nodal lines and isolated zeros in atomic-scale Josephson patterns, distinguishing unconventional pairing symmetries.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2604.10207v3": {
+    "Title": "Pressure-induced decoupling of the pseudogap and superconductivity in a bilayer cuprate",
+    "Date": "2026-12-16T09:51:08Z",
+    "Quality_Filter": {
+      "fingerprint": "3d55acb5f17431fcb54051532cae7731f33cfe7daf937fbbcefb5764d232cd06",
+      "reject": false
+    },
+    "Finding_Summary": "Using ultrafast optical spectroscopy on underdoped Bi2Sr2CaCu2O8+δ up to 37 GPa, the study finds distinct pressure evolutions of the pseudogap and superconducting states, favoring a two-gap scenario.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.26147v1": {
+    "Title": "Experimental Demonstration of Control-Assisted Interleaved Randomized Benchmarking in a Superconducting Circuit",
+    "Date": "2026-12-16T08:40:08Z",
+    "Quality_Filter": {
+      "fingerprint": "857aba34aa5d89a9cb384f9cb6dc2df1a34704bd4ebf55260bba21d54df69480",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.26132v1": {
+    "Title": "Ultrafast melting of charge-density-wave order and a transient metastable state in 4\\textit{H\\textsubscript{b}}-TaS\\textsubscript{2}",
+    "Date": "2026-12-16T08:26:54Z",
+    "Quality_Filter": {
+      "fingerprint": "7a2bc64549566ac00582674e0dacfa8856fa548f4b6e458a0354df5989244982",
+      "reject": false
+    },
+    "Finding_Summary": "Using time- and angle-resolved photoemission spectroscopy, the study finds that above a characteristic fluence the CDW gap in 1T-TaS2 heterostructures becomes indistinguishable from zero, identifying a transient metastable electronic state.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.26084v1": {
+    "Title": "Uniaxial orbital magnetism in lightly doped superconducting cuprates",
+    "Date": "2026-12-16T07:52:15Z",
+    "Quality_Filter": {
+      "fingerprint": "ccf7354adce83a37440be19b5884e78e84a3e62ce905cf9bc635aecc6673f2b0",
+      "reject": false
+    },
+    "Finding_Summary": "Using polarized neutron diffraction on twin-free YBa2Cu3O6.4 single crystals, the study finds a uniaxial orbital magnetism order below ~200–250 K, linking loop currents to electronic charge nematicity.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.03300v2": {
+    "Title": "Observing string breaking in an ancilla-free digital quantum simulation of $(2+1)$-dimensional $\\mathbb Z_2$-Higgs gauge theory",
+    "Date": "2026-12-16T07:22:20Z",
+    "Quality_Filter": {
+      "fingerprint": "03519fb520aa819227273e7742548155a9681744b1f9b812daa76762d71969e7",
+      "reject": false
+    },
+    "Finding_Summary": "Using a 63-qubit superconducting processor simulating a (2+1)-dimensional Z2 gauge theory with Ising matter, the study observes resonant pair creation and establishes string breaking irrespective of transverse flux motion.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
