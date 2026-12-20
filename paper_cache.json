@@ -8773,5 +8773,147 @@
     "Finding_Summary": "Using a 63-qubit superconducting processor simulating a (2+1)-dimensional Z2 gauge theory with Ising matter, the study observes resonant pair creation and establishes string breaking irrespective of transverse flux motion.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.29350v1": {
+    "Title": "Certified mirror randomized benchmarking without assuming exponential decay",
+    "Date": "2026-12-17T18:38:12Z",
+    "Quality_Filter": {
+      "fingerprint": "d5230455e8b26739fa76caed191fc23e9598b1b3e0d03451bd002ee295b4927f",
+      "reject": false
+    },
+    "Finding_Summary": "Using a testing-by-betting statistical approach for mirror randomized benchmarking, the study finds certified confidence intervals for process polarization that hold without assuming exponential decay, and rejects the exponential-decay hypothesis in all hardware runs.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.29320v1": {
+    "Title": "Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors",
+    "Date": "2026-12-17T18:22:33Z",
+    "Quality_Filter": {
+      "fingerprint": "10cb53cf24da2856950dbe2a5b36253a2b837e6780dd3b15a055c54358d11690",
+      "reject": false
+    },
+    "Finding_Summary": "Using shift-invert matrix-product-state branch analysis (SIMBA), the study computes all single-excitation dressed states of a 77-qubit, 136-coupler array with Hilbert-space dimension ~10^111 and identifies which delocalize.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2607.24937v3": {
+    "Title": "Resolving Structure in Prethermal Floquet Dynamics with Precision Quantum Computation",
+    "Date": "2026-12-17T17:42:01Z",
+    "Quality_Filter": {
+      "fingerprint": "134d89577b30b568176b541509343ddad1df22bf6a4ebe4c611a05d8e55b7e0d",
+      "reject": false
+    },
+    "Finding_Summary": "Using QESEM error suppression and mitigation on an IBM Heron r3 processor, the study resolves long-lived subharmonic prethermal oscillations in a Floquet Ising magnet of up to 74 qubits and finds an unexpectedly slow decrease in oscillation amplitude with system size.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2601.03352v2": {
+    "Title": "Interlayer Charge-Transfer Ferroelectric Fluctuations as a Pairing Mechanism in van der Waals Superconductors",
+    "Date": "2026-12-17T17:36:27Z",
+    "Quality_Filter": {
+      "fingerprint": "b7fdad145f23067b31f3dfb1f264752feff5522db85404bd894d21120fe283a0",
+      "reject": false
+    },
+    "Finding_Summary": "Using a theory of superconductivity mediated by interlayer breathing and shear modes, the study finds that proximity to a ferroelectric or antiferroelectric quantum critical point provides a strong-coupling pairing channel, with accidental degeneracy between interlayer triplet states.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.29201v1": {
+    "Title": "Andreev Hole Spin Qubit",
+    "Date": "2026-12-17T17:25:32Z",
+    "Quality_Filter": {
+      "fingerprint": "159f1c1c337d8b38740ad9cd3e0474be23653715ec6d7aadb2a69d79d732bd4d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Hamiltonian derived from a Luttinger-Kohn model for a planar Ge quantum dot coupled to two proximitized regions, the study finds that magnetotunneling and Knight shift produce a phase-dependent spin quantization axis, making the superconducting phase a spin knob without requiring zero-field spin-orbit splitting.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.05471v2": {
+    "Title": "Topological Chirality Reversals in Dephased Quantum Walks",
+    "Date": "2026-12-17T16:50:46Z",
+    "Quality_Filter": {
+      "fingerprint": "35689bb64b02f236382c96417e816b070e221289dfa37cc8bbfd4ac981502d48",
+      "reject": false
+    },
+    "Finding_Summary": "Using a noise-averaged two-point correlation analysis and a point-gap winding number, the study finds that on-site dephasing can reverse the chirality of chiral quantum walks via a topological phase transition.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.28917v1": {
+    "Title": "Nonreciprocal magnetotransport through unidimensional helical states in crystalline Bismuth Josephson junctions",
+    "Date": "2026-12-17T15:26:08Z",
+    "Quality_Filter": {
+      "fingerprint": "8a07f2bb81ede0f7c4ee408dc3e447d4697fc478c3489ad21b9b4b2fbc5042d3",
+      "reject": false
+    },
+    "Finding_Summary": "Using magnetotransport measurements on bismuth nanowires with superconducting electrodes, the study finds that the Josephson diode effect and bilinear magnetoresistance share a common origin in current-induced spin polarization.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.28826v1": {
+    "Title": "Spectral Filtering of Triplet Correlations in Rashba Superconducting Quantum Dots",
+    "Date": "2026-12-17T14:44:29Z",
+    "Quality_Filter": {
+      "fingerprint": "47d77338ed007bd0a3c2d392007542d2a9a6e7ad916281e06dac41820cc8686a",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Rashba superconducting quantum dot, the study finds that quantum confinement selectively enhances equal-spin Andreev reflection, producing a characteristic doublet in the charge current.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2607.17081v2": {
+    "Title": "quchip: Differentiable Modeling of Quantum Chips",
+    "Date": "2026-12-17T14:18:34Z",
+    "Quality_Filter": {
+      "fingerprint": "5871c1b2d4a76ae4cd8ebc4636b1367a5fb1544e52dec9bfd43c41136342d643",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.28676v1": {
+    "Title": "Universal charge-density model for predicting the electronic structure of high-pressure materials",
+    "Date": "2026-12-17T13:35:39Z",
+    "Quality_Filter": {
+      "fingerprint": "e00b51bb64c05d78dc04630111e176f66a2a621596974b1b8be6ec7fae2ad03f",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2606.19339v2": {
+    "Title": "Quantum solitons and their quantum walks in transmon arrays",
+    "Date": "2026-12-17T11:30:42Z",
+    "Quality_Filter": {
+      "fingerprint": "e510504752b33e630183e229b8e32326ae65b96fcf5117e56762821665adc251",
+      "reject": false
+    },
+    "Finding_Summary": "Using a theoretical Bose-Hubbard model of capacitively coupled transmons, the study finds that the lowest-energy band contains spatially localized quantum solitons whose time evolution shows a quantum walk.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.28337v1": {
+    "Title": "MLIRQ: An Extensible Compiler Infrastructure for Quantum Computing",
+    "Date": "2026-12-17T10:22:08Z",
+    "Quality_Filter": {
+      "fingerprint": "2049bc59fc68606c58937ae86e2af0d602799b2647d3f1bfc219239d6ab1996d",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.28248v1": {
+    "Title": "Pairing-induced anisotropy of interlayer magnetic exchange in a Rashba bilayer",
+    "Date": "2026-12-17T09:24:46Z",
+    "Quality_Filter": {
+      "fingerprint": "ef607ce32c402186bcd3cf47686b46bd0f02d16954d2e846213fda4b35a86cc7",
+      "reject": false
+    },
+    "Finding_Summary": "Using a two-band Dirac model, the study finds that the second-order interlayer exchange anisotropy in the A2u state is -(t⊥/μ)² times that in the A1u state.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.17892v2": {
+    "Title": "Symplectic neural network surrogate modeling of nonlinear magnetic elements for particle tracking",
+    "Date": "2026-12-17T09:22:16Z",
+    "Quality_Filter": {
+      "fingerprint": "b09658c635a1864c03aac54e57a42509de7e73694af4a4464ab27d03f9b575fd",
+      "reject": true
+    }
   }
 }
