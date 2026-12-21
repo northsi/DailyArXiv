@@ -8915,5 +8915,153 @@
       "fingerprint": "b09658c635a1864c03aac54e57a42509de7e73694af4a4464ab27d03f9b575fd",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.31347v1": {
+    "Title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",
+    "Date": "2026-12-18T18:54:08Z",
+    "Quality_Filter": {
+      "fingerprint": "0df4a9631ef32b34082a8029b406d8648f2d318dfef189b0c2fa09c385db795e",
+      "reject": false
+    },
+    "Finding_Summary": "Using gamma-radiation experiments on Si/SiGe quantum dot charge sensors combined with Geant4/G4CMP Monte Carlo simulations, the study finds correlated loading-voltage jumps from trap filling by radiation-generated carriers, with traps likely microns away.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.31282v1": {
+    "Title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
+    "Date": "2026-12-18T18:24:15Z",
+    "Quality_Filter": {
+      "fingerprint": "401bbdfc622ea67c59b21531562d526b241adde0d0e5f6fb68e128230cbf41b1",
+      "reject": false
+    },
+    "Finding_Summary": "Using scanning transmission electron microscopy and X-ray diffraction on annealed Nb/Si interfaces, the study finds a thickening bilayer silicide region that develops NbSi2 crystallites yet causes negligible change in power-independent microwave loss in coplanar waveguide resonators.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.31256v1": {
+    "Title": "How topological are the surface states of UTe$_2$?",
+    "Date": "2026-12-18T18:14:05Z",
+    "Quality_Filter": {
+      "fingerprint": "fc224c8c0aa6f92c758e910611e7e16fdb3cb70cde0365d1161da1a095e3e823",
+      "reject": false
+    },
+    "Finding_Summary": "Using symmetry-based analysis of odd-parity pairings on UTe2 surfaces, the study finds that the surface states producing observed quasiparticle-interference wave vectors are protected only by approximate spin-rotation symmetry, lack Majorana character, and become gapped when that symmetry is broken.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.37494v2": {
+    "Title": "Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO$_3$",
+    "Date": "2026-12-18T17:34:49Z",
+    "Quality_Filter": {
+      "fingerprint": "2cf80c6d93865b34590a0ec732dde3bd29c71607f494e09f0ed90da10384bd59",
+      "reject": false
+    },
+    "Finding_Summary": "Using anharmonic-coupling calculations of bulk SrTiO3, the study finds an intrinsic acousto-roto-polar instability forming a roton-featured modulation of 14-18 unit cells that reconstructs electronic states and opens a gap near the conduction-band edge.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.31114v1": {
+    "Title": "Beyond ideal proximity in hybrid nanostructures: a unified ballistic-diffusive description",
+    "Date": "2026-12-18T16:38:23Z",
+    "Quality_Filter": {
+      "fingerprint": "6fa7641e50b7c07a2a5a1ae16873f545221c5bca7d085a8dcfedc3612f8c415d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Green-function approach treating the ballistic channel microscopically and the diffusive shell via Usadel equations, the study finds that perpendicular fields produce non-reciprocal nonlocal conductance and split the topological transition into exceptional points with a weak skin effect.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.31012v1": {
+    "Title": "All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control",
+    "Date": "2026-12-18T15:50:27Z",
+    "Quality_Filter": {
+      "fingerprint": "e418a8eb85feb9125c0f69cbf96235da5402112bc0fa0be9d58262093fe7a14e",
+      "reject": false
+    },
+    "Finding_Summary": "Using an all-microwave CNOT gate between the edge transmons of a three-transmon chain with shared pulse driving, the study finds a 120-ns gate with fidelity 0.950±0.011, heralded on the mediator.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.04868v2": {
+    "Title": "Probing Fermi sea topology via superconductivity in the presence of Berry curvature",
+    "Date": "2026-12-18T15:35:58Z",
+    "Quality_Filter": {
+      "fingerprint": "b74a8eec1f0a92ac45a45dc1450075ad5ed955086e8e0fbf9c675213dccdf8f6",
+      "reject": false
+    },
+    "Finding_Summary": "Using an s-wave superconductor coupled to a metal with nonzero Berry curvature, the study finds a topological superconducting phase whose Chern number equals or matches the parity of the Fermi sea's Euler characteristic.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.30957v1": {
+    "Title": "Manhattan-Style Josephson Junction Arrays for Compact Low-Loss Quantum Circuits",
+    "Date": "2026-12-18T15:18:29Z",
+    "Quality_Filter": {
+      "fingerprint": "1d17f028b746857477cc507ceade17dc8d72e359876ebade1adbcad4af9d8151",
+      "reject": false
+    },
+    "Finding_Summary": "Using microwave scattering measurements on Manhattan-style Josephson junction array lumped-element resonators, the study finds internal quality factors exceeding Q_i=10^6 at the single-photon level.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2605.24252v2": {
+    "Title": "Hybrid Quantum-Classical Machine Learning Algorithms for Multi-Output Time-Series Forecasting at Utility Scale",
+    "Date": "2026-12-18T14:06:45Z",
+    "Quality_Filter": {
+      "fingerprint": "e93a64cb1760b0babf2b742e885d7fe4536024e7559dbbe43601fa1b1e9b2657",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.30730v1": {
+    "Title": "Chemical Control of Competing Electronic Orders through Dilute Chain Substitution in ZrTe$_3$",
+    "Date": "2026-12-18T13:28:22Z",
+    "Quality_Filter": {
+      "fingerprint": "73dce2260beb9906e9b3278f6385af46bdbc73727a5f13b3b22fc74d1c988b49",
+      "reject": false
+    },
+    "Finding_Summary": "Using atomic-scale imaging, first-principles calculations, and ultrafast spectroscopy on 0.5% Se-substituted ZrTe_3, the study finds enhanced superconductivity favoring stronger coupling between pre-existing superconducting filaments rather than homogeneous partial gapping.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.30705v1": {
+    "Title": "Quantum kinetic theory for the ultrafast dynamics of superconductors",
+    "Date": "2026-12-18T13:20:04Z",
+    "Quality_Filter": {
+      "fingerprint": "5aa385799c8d8a0bac421869369189f40a0c9447b09198c1fbd26a84246174b9",
+      "reject": false
+    },
+    "Finding_Summary": "Using a quantum-kinetic framework based on non-equilibrium Green's functions with Fan--Migdal and Born--Markov approximations, the study derives coupled equations of motion for electronic populations, Cooper-pair amplitudes, and the superconducting order parameter.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2601.21923v2": {
+    "Title": "Scalable quantum-enhanced greedy algorithm for maximum independent set problems",
+    "Date": "2026-12-18T13:16:26Z",
+    "Quality_Filter": {
+      "fingerprint": "a0435034a736ed7e2752a2979d0516c80a2f2767617ff725546dfa1f193cd931",
+      "reject": false
+    },
+    "Finding_Summary": "Using a hybrid QAOA-greedy algorithm implemented on a 20-qubit superconducting device and tensor network simulations, the study finds that at depth p=4 it significantly outperforms classical greedy and sophisticated approximation algorithms for Maximum Independent Set.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.30535v1": {
+    "Title": "Dislocations in QCD: Superconductivity and Anomaly-induced Persistent Current",
+    "Date": "2026-12-18T11:21:41Z",
+    "Quality_Filter": {
+      "fingerprint": "d02697b62b34f48aa3ab1352a226a4f95418146eae8fc80f738a52aed3e72521",
+      "reject": false
+    },
+    "Finding_Summary": "Using two-flavor chiral perturbation theory with the Wess-Zumino-Witten anomalous coupling, the study finds that in a strong magnetic field at finite baryon chemical potential the pion string becomes a topologically protected dislocation of the chiral soliton lattice, carrying an integer Burgers winding and supporting anomaly-induced persistent currents.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.07127v2": {
+    "Title": "Niobium Titanium Nitride as a High Tensile Stress Material for Nanomechanics",
+    "Date": "2026-12-18T10:28:16Z",
+    "Quality_Filter": {
+      "fingerprint": "239ef02228c08700618d29fb49442778422f76e129811b7ba450034b177755ce",
+      "reject": true
+    }
   }
 }
