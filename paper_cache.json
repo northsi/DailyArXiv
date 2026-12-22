@@ -9063,5 +9063,158 @@
       "fingerprint": "239ef02228c08700618d29fb49442778422f76e129811b7ba450034b177755ce",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.35383v1": {
+    "Title": "Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure",
+    "Date": "2026-12-21T18:11:53Z",
+    "Quality_Filter": {
+      "fingerprint": "2f62163fec9265236af36d72b3e0f6ca71c1ffb708e05aeae5e906f4a7276be6",
+      "reject": false
+    },
+    "Finding_Summary": "Using particle swarm optimization combined with first-principles calculations, the study finds that C2/m Li₆S exhibits a connected interstitial anionic electron geometry with a predicted Tc of 24.6 K at 90 GPa, with strong electron-phonon coupling preferentially involving Li vibrations near connected interstitial regions.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.35380v1": {
+    "Title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
+    "Date": "2026-12-21T18:10:49Z",
+    "Quality_Filter": {
+      "fingerprint": "ee2d8097cbcb9a8116105e069f2c019dc55329fd2c55f7e592556bd46a9cc37a",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2602.23544v2": {
+    "Title": "High-Temporal-Resolution Measurements of the Impacts of Ionizing Radiation on Superconducting Qubits",
+    "Date": "2026-12-21T18:03:05Z",
+    "Quality_Filter": {
+      "fingerprint": "54132d0c8c2b76d15c0f09d6017573600771f6c3daa8e15b07a3b9fc37e234bf",
+      "reject": false
+    },
+    "Finding_Summary": "Using microwave kinetic inductance detectors with 1 μs timing resolution, the study finds no correlation between two-level system scrambling events and ionizing radiation events, and measures fast qubit recovery with a characteristic time of 13±1 μs.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.35323v1": {
+    "Title": "Orbital hybridization, electron--phonon coupling and magnetic excitations in trilayer nickelates",
+    "Date": "2026-12-21T17:43:04Z",
+    "Quality_Filter": {
+      "fingerprint": "4b78927d02e6764ca9d89194617d1d72640b7e7c582df110bb74168440d8ca14",
+      "reject": false
+    },
+    "Finding_Summary": "Using X-ray absorption spectroscopy and resonant inelastic X-ray scattering, the study finds that Pr₄Ni₃O₁₀ and La₄Ni₃O₁₀ have comparable magnetic bandwidths (~60 meV) despite different optimal Tc, with Pr₄Ni₃O₁₀ showing stronger planar but weaker out-of-plane Ni-O hybridization and a pronounced bond-buckling mode near 40 meV.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.35159v1": {
+    "Title": "Effects of one-dimensional sinusoidal surface corrugation on electron--phonon pairing in superconducting metal films",
+    "Date": "2026-12-21T16:35:06Z",
+    "Quality_Filter": {
+      "fingerprint": "bccb0ef52c872f5f0d35280e95b7b571039d7d6541bf1036937226fc924d142f",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2611.23390v2": {
+    "Title": "Trapped fermions frustrate multiterminal Josephson networks",
+    "Date": "2026-12-21T16:00:55Z",
+    "Quality_Filter": {
+      "fingerprint": "a23a2635db2e2e05d2c0d43b70b8b46f772d161fbaf4a107a5f73c627c399d7d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a quantum dot coupled to three superconducting islands in a honeycomb array, the study finds that trapped electrons frustrate superconducting phases to produce charge-6e coherence with a pronounced third harmonic in the Josephson current, and that adding one dot per hexagon reduces ground states to two winding configurations favoring ferromagnetic spin alignment.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.35036v1": {
+    "Title": "Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization",
+    "Date": "2026-12-21T15:36:20Z",
+    "Quality_Filter": {
+      "fingerprint": "e1d8240d7b936253928349d9fcdb2b7fc605ba656e74377563dcd248286e479e",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2611.17344v2": {
+    "Title": "Rank-One Ultralight Dark Matter Response in a Full-Tensor Gravity Gradiometer",
+    "Date": "2026-12-21T14:55:15Z",
+    "Quality_Filter": {
+      "fingerprint": "05608ff0e49009199ae305021a882d36a0f8c144532715437a3604b92c2f45a4",
+      "reject": false
+    },
+    "Finding_Summary": "Using a tetrahedral superconducting gravity gradiometer with test masses assigned two materials in a 2+2 pattern, the study finds a composition-dependent response to dilaton-coupled ultralight dark matter that yields six parameter-free constraints on the nine reconstructed tensor components.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.34942v1": {
+    "Title": "Which Local Measurements Make Unseen Compositions Predictable?",
+    "Date": "2026-12-21T14:51:35Z",
+    "Quality_Filter": {
+      "fingerprint": "5bf0746095086d4c405d223295bdb0abea7206be9b137e3f218154bab87b793d",
+      "reject": false
+    },
+    "Finding_Summary": "Using a proven measurement criterion tested on two superconducting quantum processors, the study finds that correlations between path-crossing sites on separate parts predict connected-device output with mean absolute error 0.035 and 0.064, versus 0.64 and 0.52 for ordinary measurements.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.34921v1": {
+    "Title": "Multigap superconductivity and direct Rashba in proximitized Ge",
+    "Date": "2026-12-21T14:42:59Z",
+    "Quality_Filter": {
+      "fingerprint": "7b9242426aa1a5216bedcfe08538d72b8cd10f9e157ba4c0d9bc565af7d683fe",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.34902v1": {
+    "Title": "Electronic evidence for intrinsic topological pairing in spin-triplet superconductor K2Cr3As3",
+    "Date": "2026-12-21T14:35:04Z",
+    "Quality_Filter": {
+      "fingerprint": "df6ffdcb8e2c836ead7085b0a10c1e84337ec9c5733cb1c76965e5e8b23237fa",
+      "reject": false
+    },
+    "Finding_Summary": "Using dilution-refrigerator scanning tunneling microscopy with nano-cleavage on K2Cr3As3, the study finds a full pairing gap and vortex-core zero-energy bound states with half-integer-shifted Caroli-de Gennes-Matricon states and spin polarization, supporting Majorana zero modes.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.34893v1": {
+    "Title": "Recombination of non-equilibrium quasiparticles in disordered superconductors",
+    "Date": "2026-12-21T14:29:16Z",
+    "Quality_Filter": {
+      "fingerprint": "ce8e87c94a4a551f5cd732cebfc30010e74689a6f254719b3d45a6eeebf74e38",
+      "reject": false
+    },
+    "Finding_Summary": "Using a disordered β-Ta microwave kinetic inductance detector with varied photon wavelength and quasiparticle occupation volume, the study finds non-exponential single-photon response decay caused not by self-recombination but by an additional photon-energy-independent mechanism.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.34872v1": {
+    "Title": "Absence of superconductivity in the half-filled Hubbard model",
+    "Date": "2026-12-21T14:19:48Z",
+    "Quality_Filter": {
+      "fingerprint": "2da38c34a268c0c2f46a0d7522a943cb58c1e0d5489b2e7bc8b5f4a2a24f08b8",
+      "reject": false
+    },
+    "Finding_Summary": "Using a formally Lean-verified proof for the repulsive Hubbard model at half filling on connected bounded-degree bipartite graphs, the study finds that ground states exhibit no superconducting off-diagonal long-range order for any interaction strength U>0.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.34861v1": {
+    "Title": "High-fidelity coherent control of $^{87}$Sr nuclear-spin qubits in a cryogenic environment",
+    "Date": "2026-12-21T14:15:17Z",
+    "Quality_Filter": {
+      "fingerprint": "2a6a86095e297c57dbe5808b09cc646789c3419051407c8999ebf59a85d2b05a",
+      "reject": false
+    },
+    "Finding_Summary": "Using high-fidelity control of 87Sr nuclear-spin qubits in an optical tweezer array inside a cryogenic environment with strong magnetic fields, the study finds permille-level randomized-benchmarking infidelity and coherence extended to multi-second scales by a single spin-echo pulse.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.34852v1": {
+    "Title": "Curvature of the superconducting density matrix functional from the Eliashberg self-energy",
+    "Date": "2026-12-21T14:12:09Z",
+    "Quality_Filter": {
+      "fingerprint": "a69205966479eaf1e88628ee9a5bf7c79e200cabd1d65e314c6c6cb5f41c75db",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Schur-complement elimination of the temporal dimension from the one-particle Green's function, the study finds a formally static formula for the free-energy curvature whose lowest eigenvalue vanishes at the superconducting transition temperature.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
