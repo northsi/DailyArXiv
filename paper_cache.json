@@ -9216,5 +9216,149 @@
     "Finding_Summary": "Using a Schur-complement elimination of the temporal dimension from the one-particle Green's function, the study finds a formally static formula for the free-energy curvature whose lowest eigenvalue vanishes at the superconducting transition temperature.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.37745v1": {
+    "Title": "Learning to Control Topological Correlations in Superconducting Neural Fields",
+    "Date": "2026-12-22T18:59:13Z",
+    "Quality_Filter": {
+      "fingerprint": "462e0b655f851d13c65b9dec8db2ced966f60b95f2b826cc7d5b9ee90d9f1641",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.37652v1": {
+    "Title": "Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators",
+    "Date": "2026-12-22T18:22:45Z",
+    "Quality_Filter": {
+      "fingerprint": "b06c60dd4845f5234e1677efdb285969cae9df181c5a36a0ab3f1daab998386f",
+      "reject": false
+    },
+    "Finding_Summary": "Using thermal tensor networks and a lithium quantum gas microscope, the study finds that isentropic doping cools the doped Hubbard model to a minimum near 1/8 doping, reaching T/t≈0.1 via a system–reservoir protocol.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.37608v1": {
+    "Title": "A witness of nonclassical information integration in artificial and living systems",
+    "Date": "2026-12-22T18:02:14Z",
+    "Quality_Filter": {
+      "fingerprint": "c92b5090d077b4f4f2247d0dec8c6d7a6db316dfa0c9d4f5fa775bd7abd825d8",
+      "reject": false
+    },
+    "Finding_Summary": "Using an experimentally accessible integrated-information measure implemented on four superconducting qubits, the study finds that one of two quantum-preserving network configurations violates the two-bit classical upper bound.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.37588v1": {
+    "Title": "Digital quantum simulation of thermal relaxation asymmetries and a quantum Otto engine on IBM quantum processors",
+    "Date": "2026-12-22T17:52:44Z",
+    "Quality_Filter": {
+      "fingerprint": "12d9c94dbf1d8b2da3bbf628eb1ccc9de3655716fb81787e02866aae469cf2e7",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2610.20553v2": {
+    "Title": "Metallic electron crystals in rhombohedral graphene as a bridge to twisted WSe$_2$",
+    "Date": "2026-12-22T17:20:14Z",
+    "Quality_Filter": {
+      "fingerprint": "3ac4598cc7596b3d45980de1c1a56834faa026a0ed34f97a699bb050c529d0fc",
+      "reject": false
+    },
+    "Finding_Summary": "Using calculations of Wigner crystal states in pentalayer rhombohedral multilayer graphene, the study finds a metallic Wigner crystal that breaks three-fold rotation symmetry, yielding a triangular-lattice t-V model resembling twisted WSe₂.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.37467v1": {
+    "Title": "Fast Machine Learning for Science: A Roadmap",
+    "Date": "2026-12-22T16:52:31Z",
+    "Quality_Filter": {
+      "fingerprint": "6e6eb6a7968c27f43c02db80e1a661b60ba4a8a902878fc46417d9304925ac27",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.37395v1": {
+    "Title": "All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon",
+    "Date": "2026-12-22T16:18:26Z",
+    "Quality_Filter": {
+      "fingerprint": "e3303e926f72108d2941da9d12f95fd6c5396a1e89a1b53ee0d564ac4416c487",
+      "reject": false
+    },
+    "Finding_Summary": "Using a microwave-driven fixed-frequency transmon coupled to two cavity modes, the study demonstrates a controlled-Z gate with conditional phase 0.96π and decoherence-limited process fidelity 0.73.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.37390v1": {
+    "Title": "$T_{\\mathrm{c}}$ from real space: first-principles electron-phonon superconductivity in FHI-aims",
+    "Date": "2026-12-22T16:17:41Z",
+    "Quality_Filter": {
+      "fingerprint": "8f1c85a2b9dcdfd126c2da9f26fe985da4f7f13377502aee6402453a4c233790",
+      "reject": false
+    },
+    "Finding_Summary": "Using a first-principles finite-difference electron-phonon implementation in FHI-aims, the study reproduces Nb benchmarks within a few percent and finds weak coupling (λ=0.12–0.19) in κ-(BEDT-TTF)₂Cu[N(CN)₂]Br, insufficient for its 11.6 K Tc.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2511.07566v2": {
+    "Title": "Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states",
+    "Date": "2026-12-22T15:16:13Z",
+    "Quality_Filter": {
+      "fingerprint": "76f744d1939799c95d46877f8209242dedbc3ed4c960d5619d445a13ca27d137",
+      "reject": false
+    },
+    "Finding_Summary": "Using Pfaffian neural quantum state wavefunctions, the study finds a non-superconducting filled stripe phase at strong coupling and low hole doping, while superconductivity coexisting with partially-filled stripes is stabilized by negative next-nearest-neighbor hopping t' > 0.1.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.34019v2": {
+    "Title": "Mode-zero instability driven by the main cavity with PI feedback in double-rf systems",
+    "Date": "2026-12-22T15:08:30Z",
+    "Quality_Filter": {
+      "fingerprint": "f6ce8e42601ee1cde58a9bd44a1103231967baa18d33c73a2c0330a860a81526",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2509.18205v5": {
+    "Title": "Structure-Fair Quantum Circuit Complexity: An Auditable Information-Theoretic Lower Bound",
+    "Date": "2026-12-22T14:55:24Z",
+    "Quality_Filter": {
+      "fingerprint": "81f933385488717ee302e23af0f05cea2f6834bdebd5e8bf9782731b4fac3d80",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2505.16930v2": {
+    "Title": "Anomalous magnetic response in CPT-odd superconductivity",
+    "Date": "2026-12-22T14:44:11Z",
+    "Quality_Filter": {
+      "fingerprint": "03b1a113d80cc9f1d3bc665ee30596c0d91595f1e67a96b101ffab68859109ad",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.37127v1": {
+    "Title": "Superconducting GHZ states beyond 100 qubits without post-selection",
+    "Date": "2026-12-22T14:11:10Z",
+    "Quality_Filter": {
+      "fingerprint": "94d005573371c96fd01ac9803a1736b9ebd2f112dad2eff96d7f4453d91fcafd",
+      "reject": false
+    },
+    "Finding_Summary": "Using trees of CNOT gates with timing chosen so each qubit joins as late as possible on the 120-qubit ibm_phoenix processor, the study prepares and certifies GHZ states of up to 114 qubits exceeding the 1/2 entanglement threshold with every shot kept.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.35380v2": {
+    "Title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
+    "Date": "2026-12-22T13:55:04Z",
+    "Quality_Filter": {
+      "fingerprint": "ee2d8097cbcb9a8116105e069f2c019dc55329fd2c55f7e592556bd46a9cc37a",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2606.09797v2": {
+    "Title": "Proximity-induced orbital antiferromagnetism in Ising superconductors",
+    "Date": "2026-12-22T13:39:18Z",
+    "Quality_Filter": {
+      "fingerprint": "77b7c16bab965c51a5e784a4713d7aff2cd9328d89ea66e4a017fe02a0a50f99",
+      "reject": false
+    },
+    "Finding_Summary": "Using first-principles and Bogoliubov–de Gennes calculations on NbSe₂/MnPS₃, the study predicts a proximity-induced orbital antiferromagnetic superconducting state with atomic-scale phase modulation and loop currents, requiring at least three nonequivalent magnetic sublattices and finite spin–orbit coupling.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
