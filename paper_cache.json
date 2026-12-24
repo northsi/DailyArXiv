@@ -9360,5 +9360,158 @@
     "Finding_Summary": "Using first-principles and Bogoliubov–de Gennes calculations on NbSe₂/MnPS₃, the study predicts a proximity-induced orbital antiferromagnetic superconducting state with atomic-scale phase modulation and loop currents, requiring at least three nonequivalent magnetic sublattices and finite spin–orbit coupling.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.39714v1": {
+    "Title": "Anisotropic vortex pinning and depinning dynamics in nematic superconductors with columnar defects",
+    "Date": "2026-12-23T18:41:38Z",
+    "Quality_Filter": {
+      "fingerprint": "932f7431f1803f384cf18c8586a31da7473f3343a6f4ef2e6261ba29b2a8a23c",
+      "reject": false
+    },
+    "Finding_Summary": "Using time-dependent Ginzburg–Landau simulations of an elliptical vortex trapped by a columnar defect, the study finds that nematic-superconducting coupling produces power-law vortex capture trajectories depending on vortex-viscosity and Labusch-coefficient anisotropies.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.22678v3": {
+    "Title": "Plasmons and quantum geometry in superconducting flat-band systems",
+    "Date": "2026-12-23T17:19:00Z",
+    "Quality_Filter": {
+      "fingerprint": "f03615abfe7031720ba55d5d96705d7eb0b7d06f76d3acf03e0acb5d9d0e2078",
+      "reject": false
+    },
+    "Finding_Summary": "Using a gauge-invariant, f-sum-rule-consistent current-current response theory within mean-field approximation, the study finds that isolated flat-band superconductors host lossless plasmons whose spectral weight is governed by the quantum metric but whose dispersion is significantly flattened relative to superfluid-stiffness expectations.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.39519v1": {
+    "Title": "Quantum-kernel diagnostics for multivariate time-series forecasting",
+    "Date": "2026-12-23T17:05:41Z",
+    "Quality_Filter": {
+      "fingerprint": "f4cc4b49377743c6de0c55c3dae28684d0a0a610c49387b5124a75fcee65fe3c",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.39495v1": {
+    "Title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
+    "Date": "2026-12-23T16:53:39Z",
+    "Quality_Filter": {
+      "fingerprint": "21917837d8666903e6c4d16a338d6f306df0f09abff6f1d4ed99074147d32e8a",
+      "reject": false
+    },
+    "Finding_Summary": "Using RF measurements coupled with materials characterization on samples from the same sheet, the study finds that 1200 °C annealing of a low-RRR cavity enables full flux expulsion with decreased residual resistance while maintaining low BCS resistance and mechanical strength.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.39436v1": {
+    "Title": "Atomic scale visualization of edge photocurrent in topological crystalline insulator Pb$_{1-x}$Sn$_x$Se",
+    "Date": "2026-12-23T16:16:18Z",
+    "Quality_Filter": {
+      "fingerprint": "7a9bb1c35b8d10a523b10049312c8fd260e4cf339df4b97b19f01ee08a34b0b0",
+      "reject": false
+    },
+    "Finding_Summary": "Using ultrafast scanning tunneling microscopy on Pb$_{1-x}$Sn$_x$Se step edges, the study finds an edge-enhanced transient current near the Dirac point that decays within a picosecond in the topological x=0.3 compound but is absent in the trivial x=0.1 compound.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2512.15851v2": {
+    "Title": "High-throughput discovery of moiré homobilayers guided by topology and energetics",
+    "Date": "2026-12-23T15:46:12Z",
+    "Quality_Filter": {
+      "fingerprint": "94704cf22e0c4cef8c1240a50b5ae72d4734ef81e6d050ecb77d434a5a2e5d4c",
+      "reject": false
+    },
+    "Finding_Summary": "Using small-scale density functional theory combined with perturbation theory, the study extracts moiré band gaps, valley Chern numbers, magic angles, and lattice-relaxation thresholds for twisted K-valley semiconductor homobilayers, identifying promising platforms for correlated and topological phases.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.39365v1": {
+    "Title": "Josephson Spin Resonance: dc Detection of Single-Spin Coherence Driven by the ac Josephson Effect",
+    "Date": "2026-12-23T15:39:50Z",
+    "Quality_Filter": {
+      "fingerprint": "59e45438d9a1a0e76e5557cf78abb6406220ef7a5bd0430c2868d59704225bec",
+      "reject": false
+    },
+    "Finding_Summary": "Using a theoretical model of a superconducting tunnel junction, the study finds that Cooper-pair tunneling drives spin coherence that rectifies the Josephson current into a dc signal, enabling microwave-free spin resonance.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.37467v2": {
+    "Title": "Fast Machine Learning for Science: A Community Vision",
+    "Date": "2026-12-23T15:37:55Z",
+    "Quality_Filter": {
+      "fingerprint": "f9c3c6b24214d813b32353cd4cc5f7bdc75bb2418230de1c518fc18512b7603f",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.39361v1": {
+    "Title": "Measuring chirality and chiral domains in superconductors by diode effects",
+    "Date": "2026-12-23T15:36:58Z",
+    "Quality_Filter": {
+      "fingerprint": "369ac66c1bd2f5307cd2865e743db1865ed6c445b22baa0a32d7f677cd29c3ad",
+      "reject": false
+    },
+    "Finding_Summary": "Using a superconducting tip tunnel-coupled to a multiband superconductor, the study proposes the Josephson diode effect as a phase-sensitive probe of chirality, with diode efficiency reversing sign across a chiral domain wall.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.39350v1": {
+    "Title": "Optimal Josephson diode effect due to thermal fluctuations",
+    "Date": "2026-12-23T15:30:14Z",
+    "Quality_Filter": {
+      "fingerprint": "b746133f273b6047670ddaaf7b00ad26adfbe3a9c8bf71d2446467557ea9b023",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2611.29529v2": {
+    "Title": "On-demand source of frequency-entangled microwave photon pairs based on a transmon-resonator dimer",
+    "Date": "2026-12-23T15:21:53Z",
+    "Quality_Filter": {
+      "fingerprint": "684a80f39c72a48d21691c2858151c436a44301de76d3bce1318f883890380f7",
+      "reject": false
+    },
+    "Finding_Summary": "Using a transmon-resonator dimer with cross-Kerr coupling, the study finds that optimizing coupling and detuning yields a biphoton state with fidelity F ≈ 0.956 to a two-dimensional maximally entangled state.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.39234v1": {
+    "Title": "Coupling currents and transient loss in stacked-tape cables: the distributed CATI method",
+    "Date": "2026-12-23T14:49:06Z",
+    "Quality_Filter": {
+      "fingerprint": "75518778b49b37b268f36f141c972ef53a8f12bb99a4c451d4cd1aed75e9c69d",
+      "reject": false
+    },
+    "Finding_Summary": "Using the distributed coupled axial and transverse currents (CATI) method, the study finds that loss in twisted stacked-tape cables is governed mainly by the ratio of a coupling time constant to the discharge time constant.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.38788v1": {
+    "Title": "Superconducting CISS effect: Hidden nonreciprocity in chiral ferromagnet/superconductor junctions",
+    "Date": "2026-12-23T10:32:10Z",
+    "Quality_Filter": {
+      "fingerprint": "e62c37404ba0d938aec43d2d2c7332898577f3262f53805e248a88d079d3fdb7",
+      "reject": false
+    },
+    "Finding_Summary": "Using calculations of a model ferromagnet/superconductor junction with chiral spin-orbit coupling, the study finds that conductance can be odd in magnetization and bias near the superconducting gap edge, demonstrating a superconducting CISS effect.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2606.22080v3": {
+    "Title": "Optimizing Pump Conditions of Parametric Amplifiers for Fast Multiplexed Readout of Superconducting Qubits",
+    "Date": "2026-12-23T10:19:49Z",
+    "Quality_Filter": {
+      "fingerprint": "bf61093434bc711be63f93015ddc2b6abcfcc8afeabca1e7684918b2a436e82e",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.38753v1": {
+    "Title": "Noise-Dependent Purification in Projected Quantum Ensembles",
+    "Date": "2026-12-23T10:04:12Z",
+    "Quality_Filter": {
+      "fingerprint": "09b86e9dd10207f34bc7386341fa4c5db5e0fa32bc5c342549226c986c1bcd69",
+      "reject": false
+    },
+    "Finding_Summary": "Using an analytical theory and experiments on a superconducting quantum processor, the study finds that conditional purification depends jointly on branch-probability fluctuations and noise location, and that relocating depolarizing noise can reverse the sign of the matching-induced purity shift.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
