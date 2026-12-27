@@ -9513,5 +9513,158 @@
     "Finding_Summary": "Using an analytical theory and experiments on a superconducting quantum processor, the study finds that conditional purification depends jointly on branch-probability fluctuations and noise location, and that relocating depolarizing noise can reverse the sign of the matching-induced purity shift.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.41267v1": {
+    "Title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+    "Date": "2026-12-24T17:07:56Z",
+    "Quality_Filter": {
+      "fingerprint": "44128f18fe00b58b698cdf0bfa07a7db15f91fe9d30919e7b3c0ddddd8ebc830",
+      "reject": false
+    },
+    "Finding_Summary": "Using a mutual-inductance coupling model tuned by qubit frequency, the study finds a simulated controlled-Z gate exceeding 99.99% fidelity within 47.5 ns without decoherence.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.41205v1": {
+    "Title": "Hiding and Revealing Spatial Bath Correlations in Local Spectra via Quantum Interference",
+    "Date": "2026-12-24T16:23:15Z",
+    "Quality_Filter": {
+      "fingerprint": "92618e2843d2850c67c79657a55be6629454beeea856414d6ceade33ba4782ef",
+      "reject": false
+    },
+    "Finding_Summary": "Using a gated local electron-addition spectrum in a spring chain, the study finds it reveals velocity correlations even when equal-time force covariance vanishes, enabling ancilla-free Ramsey readout.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.37467v3": {
+    "Title": "Fast Machine Learning for Science: A Community Vision",
+    "Date": "2026-12-24T16:18:10Z",
+    "Quality_Filter": {
+      "fingerprint": "f9c3c6b24214d813b32353cd4cc5f7bdc75bb2418230de1c518fc18512b7603f",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2607.19308v2": {
+    "Title": "A unified tight-binding description of the electronic structure and Ising protection of superconductivity in misfit layered compounds",
+    "Date": "2026-12-24T15:40:26Z",
+    "Quality_Filter": {
+      "fingerprint": "378def9b4f9c34a1030a8ec45c8f22b8135bb280afbe464a769d5f2651631439",
+      "reject": false
+    },
+    "Finding_Summary": "Using a DFT-parameterized tight-binding model, the study finds tetragonal layers mediate significant interlayer spin-orbit coupling essential for reproducing bulk band structure and Ising protection of superconductivity.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2602.07116v3": {
+    "Title": "Revealing quantum geometry of solids through vacuum fluctuations",
+    "Date": "2026-12-24T14:55:46Z",
+    "Quality_Filter": {
+      "fingerprint": "14de8985e122a8716731dce26c2c7eed8a2cad6ac05ce4fe8d7f9967664db94b",
+      "reject": false
+    },
+    "Finding_Summary": "Using a superconducting LC circuit, the study finds quantum field fluctuations induce quantum geometric forces proportional to the quantum weight, repulsive on the material and attractive between capacitor plates.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.41027v1": {
+    "Title": "Thermoelectric Transport and Fano Resonance in a Quantum Dot Coupled to Majorana Zero Modes",
+    "Date": "2026-12-24T14:11:51Z",
+    "Quality_Filter": {
+      "fingerprint": "203cbd0c27e485badc8846f3240cd91ac827a4763b613aff40370bcb334adb41",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.40850v1": {
+    "Title": "Integrability breaking in quantum circuits: a quantum cellular automata testbed",
+    "Date": "2026-12-24T11:55:45Z",
+    "Quality_Filter": {
+      "fingerprint": "84e5da49a4df75d0fbc2091717a37fd9c3e55b0ded64f347194ef03a17ba9c11",
+      "reject": false
+    },
+    "Finding_Summary": "Using numerical calculations on rings up to 16 qubits, the study finds integrability-breaking currents change only via fermion-parity-breaking terms, and translation symmetry forbids transitions between quasimomentum sectors when N/gcd(N,d) is an odd prime power.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.40809v1": {
+    "Title": "Nodeless spin-triplet pairing in K$_{2}$Cr$_{3}$As$_{3}$ evidenced by $μ$SR",
+    "Date": "2026-12-24T11:25:34Z",
+    "Quality_Filter": {
+      "fingerprint": "3d201de6bc66d58456347dfb29d407ed2f1a536590db29699637beda7cd82750",
+      "reject": false
+    },
+    "Finding_Summary": "Using transverse-field muon spin relaxation down to 30 mK, the study finds a saturating relaxation rate indicating fully-gapped superconductivity, contradicting previous nodal-pairing conclusions for K₂Cr₃As₃.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.40777v1": {
+    "Title": "Returning European XFEL to user operation after the 2025 long shutdown",
+    "Date": "2026-12-24T11:06:58Z",
+    "Quality_Filter": {
+      "fingerprint": "9d7a056a06839e8c11d75005ac55fac4aecda0b6e3603e672d6525dc1ca58117",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.37819v2": {
+    "Title": "Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements",
+    "Date": "2026-12-24T11:04:59Z",
+    "Quality_Filter": {
+      "fingerprint": "ca9b43bb4e4e5e0a71aee62a62dde869237e59951b2e416a1b8df2a94799a5b6",
+      "reject": false
+    },
+    "Finding_Summary": "Using particle-number-conserving random orbital rotations with error mitigation on a 36-qubit superconducting processor, the study finds overlap readout classical cost reduced by up to three orders of magnitude, enabling a Diels–Alder barrier calculation.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.40748v1": {
+    "Title": "Spectroscopic study on the relation between the $c-f$ hybridization and Planckian metallicity in Ni-substituted CeCoIn$_5$",
+    "Date": "2026-12-24T10:51:04Z",
+    "Quality_Filter": {
+      "fingerprint": "e2a92c3b33627e03a46f51b91a474f4f5785bc98687ab4df5cf1d8f5ec8c7df8",
+      "reject": false
+    },
+    "Finding_Summary": "Using optical conductivity, Ce 3d HAXPES, and Ce 4d–4f resonant ARPES, the study finds enhanced c–f hybridization and Fermi-surface expansion with Ni substitution in CeCoIn₅, indicating strengthened Kondo coupling.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2606.24125v2": {
+    "Title": "Density-wave order enhances the phonon thermal Hall effect in a trilayer nickelate",
+    "Date": "2026-12-24T09:28:07Z",
+    "Quality_Filter": {
+      "fingerprint": "ba2e34f14753341512fcbec7b78ca47da4cee404c53868094f73936b8c88d899",
+      "reject": false
+    },
+    "Finding_Summary": "Using thermal Hall measurements on trilayer La₄Ni₃O₁₀ at ambient pressure, the study finds a finite phonon thermal Hall effect strongly enhanced below the density-wave transition at T* ≈ 140 K, with two distinct plateaus.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2605.24362v3": {
+    "Title": "A nonlocal magnetoelectric mechanism for pair density waves in EuRbFe$_4$As$_4$",
+    "Date": "2026-12-24T04:20:29Z",
+    "Quality_Filter": {
+      "fingerprint": "0450f571609d23b7e7587be04013244bbf0445736a9a5e7949f4d8cffc26064e",
+      "reject": false
+    },
+    "Finding_Summary": "Using a four-layer model with spatially varying Eu exchange fields, the study finds that opposite Rashba couplings frustrate Josephson phase locking and stabilize pair density waves, with chiral stripes spontaneously selecting pairing chirality.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.40134v1": {
+    "Title": "Weak pairing from altermagnetic spin fluctuations in compressed MnB$_4$",
+    "Date": "2026-12-24T01:02:37Z",
+    "Quality_Filter": {
+      "fingerprint": "27e469c8aab4c93f770927ee457df88f53fe8b64a0e0fc783aa12a47466d4d90",
+      "reject": false
+    },
+    "Finding_Summary": "Using spin susceptibility calculations from the nonmagnetic band structure, a staggered-field-fixed local spin interaction, and a linearized gap equation, the study finds that altermagnetic spin fluctuations alone do not explain superconductivity in MnB₄, with a leading eigenvalue of only 0.02 at 14 K for the relaxed structure.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.30001v4": {
+    "Title": "High-Tc Cuprate Superconductors From the Real-Space Structural and Localized-Electron Perspectives",
+    "Date": "2026-12-23T22:45:15Z",
+    "Quality_Filter": {
+      "fingerprint": "413715545f27f31f74b8764b28af2c9bb10cabc88a8f2e39e7a193dbceea4c52",
+      "reject": true
+    }
   }
 }
