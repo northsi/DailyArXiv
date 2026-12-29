@@ -9666,5 +9666,147 @@
       "fingerprint": "413715545f27f31f74b8764b28af2c9bb10cabc88a8f2e39e7a193dbceea4c52",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.45360v1": {
+    "Title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+    "Date": "2026-12-28T18:50:34Z",
+    "Quality_Filter": {
+      "fingerprint": "772bdfe39548ba33eb8f0d2a0eae5ba115f44068c26a4965b8cbf8629d29207d",
+      "reject": false
+    },
+    "Finding_Summary": "Using superconducting-qubit experiments on IBM Chicago and Lindblad-dynamics analysis, the study finds programmable kinetic transport in which coherent rotations implement streaming and decoherence supplies collisions, with viscosity varying over an order of magnitude at fixed relaxation rates.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.45240v1": {
+    "Title": "Multiscale First-Principles Framework for Superconductivity at Finite Temperature",
+    "Date": "2026-12-28T17:47:58Z",
+    "Quality_Filter": {
+      "fingerprint": "671e8c896e1fd9a8ab216fade12d4ac57680e148ea52cd0647cbbae41d28dd60",
+      "reject": false
+    },
+    "Finding_Summary": "Using a scalable first-principles Wannier-function framework integrating density-functional theory, Migdal-Eliashberg pairing, Bogoliubov-de Gennes calculations, and real-space embedding, the study finds that electron doping can enhance proximity-induced superconducting correlations and energy scales by orders of magnitude in Nb/Bi2Te3 heterostructures.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2504.16816v18": {
+    "Title": "Unifying pendulum-like dynamical regimes via complex time",
+    "Date": "2026-12-28T16:24:36Z",
+    "Quality_Filter": {
+      "fingerprint": "6cdc6d9247dbcf5511e9b87be2c02d6846562e4e706d20482d5a88471e019a21",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2610.13946v2": {
+    "Title": "Interferometric scattering-matrix reconstruction in an entangling quantum Hubbard quasiparticle collider",
+    "Date": "2026-12-28T15:17:26Z",
+    "Quality_Filter": {
+      "fingerprint": "67bde4e8584a2eb25ebaef2653b4f51763f759441f97cfdcb4e5a275fe0c7726",
+      "reject": false
+    },
+    "Finding_Summary": "Using a Ramsey interferometer embedded in a quasiparticle collider on 42 qubits of ibm_boston, the study reconstructs the doublon-holon scattering matrix of the 1D Fermi-Hubbard model, finding a crossover from transmission- to reflection-dominated scattering and emergent coherence between outcomes.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2610.22307v3": {
+    "Title": "Extended strange metal and superconductivity in partially filled moiré Hubbard bands",
+    "Date": "2026-12-28T14:53:11Z",
+    "Quality_Filter": {
+      "fingerprint": "2667fd3ee9f9a2142812d06a960daf607aad7963f0bc947abcfd6e61c3e33855",
+      "reject": false
+    },
+    "Finding_Summary": "Using transport measurements on twisted bilayer WSe2, the study finds an extended strange metal in a partially filled Hubbard band that is clean-limit, persists to about 50 mK, spans multiple symmetry-breaking ground states, and occurs only at small twist angles.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.44919v1": {
+    "Title": "Orbital-selective Scanning Tunneling Spectroscopy of Bilayer Nickelate Superconductors",
+    "Date": "2026-12-28T14:29:25Z",
+    "Quality_Filter": {
+      "fingerprint": "7538ae1e7d8009df508e32d88f1935215275c2770a8d4cf38cb36c44e2b12888",
+      "reject": false
+    },
+    "Finding_Summary": "Using tunneling-spectrum calculations within the triplon-mediated pairing model, the study finds an s+- state with an inverse gap–DOS relation, where orbital-selective tunneling into d3z2-r2 versus dx2-y2 components governs relative peak heights without changing the gap hierarchy.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.44899v1": {
+    "Title": "Th under pressure: effects of electronic correlation on superconductivity",
+    "Date": "2026-12-28T14:20:00Z",
+    "Quality_Filter": {
+      "fingerprint": "aa9e9450aad4f488c062f9ac566d35a0b80f815b5c034ec68d2d26b432253fa3",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.44784v1": {
+    "Title": "Origin and Signatures of the Josephson Diode Effect in van der Waals Josephson Junctions with Bilayer Interfacial Magnetization",
+    "Date": "2026-12-28T12:48:08Z",
+    "Quality_Filter": {
+      "fingerprint": "4e5b5e790e8372a603fc1aa3d1d0b65ceddd12cec6738fe5fa48de412a073dc9",
+      "reject": false
+    },
+    "Finding_Summary": "Using a generalized φ0-junction formalism combining numerical simulations and analytical calculations, the study finds that bidirectional coupling between interfacial magnetization and Josephson current gives rise to a Josephson diode effect tunable by an applied magnetic field.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.44763v1": {
+    "Title": "Topological flat bands, fractional quantum anomalous Hall effects, and superconductivity in moire semiconductors",
+    "Date": "2026-12-28T12:34:01Z",
+    "Quality_Filter": {
+      "fingerprint": "5c2a63227dda8e2998b3db62f3398b79c7622e737d0e523040852127356957c3",
+      "reject": false
+    },
+    "Finding_Summary": "This review summarizes theoretical and experimental advances on the fractional quantum anomalous Hall effect and unconventional superconductivity in semiconductor moiré materials; no new method or result is stated.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.44697v1": {
+    "Title": "Exponential hierarchy of feed-forward rounds for single-qubit measurements",
+    "Date": "2026-12-28T11:40:47Z",
+    "Quality_Filter": {
+      "fingerprint": "e2c88cbd6b1c4fc1ce95612cb2df46bec2d1319386531663a03650f88b327645",
+      "reject": false
+    },
+    "Finding_Summary": "Using single-qubit measurements with one additional round of feed-forward on 72 superconducting qubits, the study finds that a second round raises success probability from 56.0% to 74.52%, exceeding the ideal one-round optimum of 58.90%.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.36964v3": {
+    "Title": "Thermally Reentrant Charge-2e Coherence in a Charge-4e Superconductor",
+    "Date": "2026-12-28T09:21:36Z",
+    "Quality_Filter": {
+      "fingerprint": "fe2c91f9e5a7b0ee693c43bbd2475f2efd641d94e163a8ad583b7f8603400305",
+      "reject": false
+    },
+    "Finding_Summary": "Using Monte Carlo simulations of a two-dimensional generalized XY model with annealed two-state bonds, the study finds an interval of algebraic charge-2e correlations between two charge-4e regimes, showing that heating can restore lost Cooper-pair coherence.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2609.13723v2": {
+    "Title": "Layer- and Orbital-Selective Mott Physics Driving Dimensional Crossover in Nickelate Superlattices",
+    "Date": "2026-12-28T08:48:35Z",
+    "Quality_Filter": {
+      "fingerprint": "b96f8e0311688cfb6cd51dd66b67a7e2bbe72522652207055bd02bc48da6275b",
+      "reject": false
+    },
+    "Finding_Summary": "Using DFT+DMFT calculations, the study finds that a LaNiO3 bilayer/monolayer heterostructure under compressive strain realizes a layer- and orbital-selective Mott transition, driving a dimensional crossover via metallization of the apical Ni(d)-z2 orbital.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.44489v1": {
+    "Title": "Hidden structure of decoherence fluctuations in superconducting qubits",
+    "Date": "2026-12-28T08:35:47Z",
+    "Quality_Filter": {
+      "fingerprint": "cf4d431d7817faa543268a194b07470b97ee4f0221061f3b6bfcf4f00677b3f9",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.44349v1": {
+    "Title": "Magnetic Field and Interference Assessment for Compact Proton Synchrocyclotrons in Multi-Vault Clinical Facilities",
+    "Date": "2026-12-28T06:53:42Z",
+    "Quality_Filter": {
+      "fingerprint": "3abb46428a9062093e054a4439b8b54ce3bc1ec02619379c94a18952ca3602e4",
+      "reject": true
+    }
   }
 }
