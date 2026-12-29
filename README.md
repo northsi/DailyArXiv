@@ -6,26 +6,16 @@ The subheadings represent search keywords. Only the most recent articles per key
 
 Results are displayed on this website after each scheduled update.
 
-Last update: 2026-12-28
+Last update: 2026-12-29
 
 ---
 
 ## 📋 Today's Overview
-*December 28, 2026*
+*December 29, 2026*
 
-### superconductivity OR superconducting (11 new today)
+### superconductivity OR superconducting (0 new today)
 
-1. **Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates**: Using a mutual-inductance coupling model tuned by qubit frequency, the study finds a simulated controlled-Z gate exceeding 99.99% fidelity within 47.5 ns without decoherence.
-2. **Hiding and Revealing Spatial Bath Correlations in Local Spectra via Quantum Interference**: Using a gated local electron-addition spectrum in a spring chain, the study finds it reveals velocity correlations even when equal-time force covariance vanishes, enabling ancilla-free Ramsey readout.
-3. **A unified tight-binding description of the electronic structure and Ising protection of superconductivity in misfit layered compounds**: Using a DFT-parameterized tight-binding model, the study finds tetragonal layers mediate significant interlayer spin-orbit coupling essential for reproducing bulk band structure and Ising protection of superconductivity.
-4. **Revealing quantum geometry of solids through vacuum fluctuations**: Using a superconducting LC circuit, the study finds quantum field fluctuations induce quantum geometric forces proportional to the quantum weight, repulsive on the material and attractive between capacitor plates.
-5. **Integrability breaking in quantum circuits: a quantum cellular automata testbed**: Using numerical calculations on rings up to 16 qubits, the study finds integrability-breaking currents change only via fermion-parity-breaking terms, and translation symmetry forbids transitions between quasimomentum sectors when N/gcd(N,d) is an odd prime power.
-6. **Nodeless spin-triplet pairing in K$_{2}$Cr$_{3}$As$_{3}$ evidenced by $μ$SR**: Using transverse-field muon spin relaxation down to 30 mK, the study finds a saturating relaxation rate indicating fully-gapped superconductivity, contradicting previous nodal-pairing conclusions for K₂Cr₃As₃.
-7. **Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements**: Using particle-number-conserving random orbital rotations with error mitigation on a 36-qubit superconducting processor, the study finds overlap readout classical cost reduced by up to three orders of magnitude, enabling a Diels–Alder barrier calculation.
-8. **Spectroscopic study on the relation between the $c-f$ hybridization and Planckian metallicity in Ni-substituted CeCoIn$_5$**: Using optical conductivity, Ce 3d HAXPES, and Ce 4d–4f resonant ARPES, the study finds enhanced c–f hybridization and Fermi-surface expansion with Ni substitution in CeCoIn₅, indicating strengthened Kondo coupling.
-9. **Density-wave order enhances the phonon thermal Hall effect in a trilayer nickelate**: Using thermal Hall measurements on trilayer La₄Ni₃O₁₀ at ambient pressure, the study finds a finite phonon thermal Hall effect strongly enhanced below the density-wave transition at T* ≈ 140 K, with two distinct plateaus.
-10. **A nonlocal magnetoelectric mechanism for pair density waves in EuRbFe$_4$As$_4$**: Using a four-layer model with spatially varying Eu exchange fields, the study finds that opposite Rashba couplings frustrate Josephson phase locking and stabilize pair density waves, with chiral stripes spontaneously selecting pairing chirality.
-11. **Weak pairing from altermagnetic spin fluctuations in compressed MnB$_4$**: Using spin susceptibility calculations from the nonmagnetic band structure, a staggered-field-fixed local spin interaction, and a linearized gap equation, the study finds that altermagnetic spin fluctuations alone do not explain superconductivity in MnB₄, with a leading eigenvalue of only 0.02 at 14 K for the relaxed structure.
+*No new papers passed screening today.*
 
 ---
 
