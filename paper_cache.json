@@ -9808,5 +9808,125 @@
       "fingerprint": "3abb46428a9062093e054a4439b8b54ce3bc1ec02619379c94a18952ca3602e4",
       "reject": true
     }
+  },
+  "https://arxiv.org/abs/2612.47067v1": {
+    "Title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+    "Date": "2026-12-29T18:00:14Z",
+    "Quality_Filter": {
+      "fingerprint": "4ef8a94ca3bc8817ce619edc6e292960ce398d426c3848709255be4c3a159fc5",
+      "reject": false
+    },
+    "Finding_Summary": "Using curated SuperCon labels and 51 physics-informed magnetic, electronic, and structural features, the study finds that label curation lowers mean squared logarithmic error by about a third and PIMES features further reduce test error by 1.4–8.5%.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2611.34474v4": {
+    "Title": "Quantum learning survives any memory loss short of total",
+    "Date": "2026-12-29T17:37:09Z",
+    "Quality_Filter": {
+      "fingerprint": "2021ba494df348696939619de1fd9991fccb477880602bdb431238d757e80bc4",
+      "reject": false
+    },
+    "Finding_Summary": "Using a proof and experiments on a superconducting processor, the study finds that quantum memory retains an exponential learning advantage at any qubit loss below one, with the advantage of 16 Bell pairs still growing at half loss.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.46822v1": {
+    "Title": "A pole--zero spectral principle and zeron pairing in correlated superconductors",
+    "Date": "2026-12-29T15:42:55Z",
+    "Quality_Filter": {
+      "fingerprint": "757f75467e63a2f6b35ac5ad1b4d8fee9ac831b45d59914a24efa24281c3f3e8",
+      "reject": false
+    },
+    "Finding_Summary": "Using a pole-zero spectral principle for constrained many-body systems, the study finds that virtual hopping binds two zerons into a nearest-neighbor spin singlet in a repulsive Hubbard plaquette.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.30438v2": {
+    "Title": "Evanescent-mode Casimir-Josephson force and gate-controlled resonances in ballistic graphene Josephson junctions",
+    "Date": "2026-12-29T15:16:15Z",
+    "Quality_Filter": {
+      "fingerprint": "90ff68388ac6f182ac5a786ad562a8ae84770fb2dc3def6254af5b6f1e8ca2c6",
+      "reject": false
+    },
+    "Finding_Summary": "Using an energy-dependent Dirac scattering matrix embedded in a normalized Matsubara determinant, the study finds that gate doping causes large oscillations and sign reversals of the phase-dependent force correction in a ballistic superconductor-graphene-superconductor junction.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.46542v1": {
+    "Title": "FrugalEDA-installer: one tag, seven platforms for traceable scientific software suites",
+    "Date": "2026-12-29T13:06:22Z",
+    "Quality_Filter": {
+      "fingerprint": "c0db5075603f67bab314f84858edb254eb3735be5349541347eb363a1d768768",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.46485v1": {
+    "Title": "Resonance Fluorescence and Autler-Townes Spectra of a Bichromatically Driven Artificial Atom",
+    "Date": "2026-12-29T12:15:29Z",
+    "Quality_Filter": {
+      "fingerprint": "ea8577999dc28eec2cf755f5bc1e3322d8c51883c5adbd88b2b930fb69e26b09",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.27387v2": {
+    "Title": "Charge-neutral Collective Modes in Interacting Chern Bands",
+    "Date": "2026-12-29T11:51:29Z",
+    "Quality_Filter": {
+      "fingerprint": "aef550c1079d05d795a4c5cea9b1fcf7c8de36e899b7011967e3edf122999aa7",
+      "reject": false
+    },
+    "Finding_Summary": "Using a parton mean-field theory with a lattice Ioffe-Larkin rule and random-phase approximation on the triangular lattice, the study finds a magnetoroton-like mode in the FCI, critical continua at topological transitions, and a Goldstone mode in the superconductor.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.46436v1": {
+    "Title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
+    "Date": "2026-12-29T11:39:41Z",
+    "Quality_Filter": {
+      "fingerprint": "aedad53e281f8bb1c557a984804774db42d3f0c54635a0602a4a65108c882833",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.46149v1": {
+    "Title": "Acoustic impedance inversion method based on quantum neural networks and tree tensor networks on superconducting quantum computers",
+    "Date": "2026-12-29T07:58:11Z",
+    "Quality_Filter": {
+      "fingerprint": "b5911f9c779dc5963709110b394db1df5a72713d3dcfbb51ccfcff09cc971c2d",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.46126v1": {
+    "Title": "100% Meissner diamagnetism in zero-field cooled highly compressed Pr$_4$Ni$_3$O$_{10}$",
+    "Date": "2026-12-29T07:41:00Z",
+    "Quality_Filter": {
+      "fingerprint": "7a784181da3884c465f179d065ac4cb162a3c839ceb6a6fd668793da7becd56e",
+      "reject": false
+    },
+    "Finding_Summary": "Using calculations of the ideal Meissner magnetic moment for the same sample dimensions, the study finds that the reported ZFC moment of pressurized Pr₄Ni₃O₁₀ equals the ideal value, indicating a complete Meissner state.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.45834v1": {
+    "Title": "A thermally activated Josephson junction probabilistic bit and its computational applications",
+    "Date": "2026-12-29T03:07:21Z",
+    "Quality_Filter": {
+      "fingerprint": "1f4456ca333461ceb5221f93dea098b4d929cd644aa995f2583d6b9b089bf5b9",
+      "reject": false
+    },
+    "Finding_Summary": "Using a thermally activated p-bit based on a superconducting Al/AlOx/Al Josephson junction, the study finds a stable sigmoidal probability response continuously tunable from 0.0040 to 0.9938.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.45826v1": {
+    "Title": "Demonstrating three-copy activation of genuine multipartite entanglement from a two-copy biseparable state: Climbing the activation hierarchy",
+    "Date": "2026-12-29T03:00:18Z",
+    "Quality_Filter": {
+      "fingerprint": "d82fe61bd5749b3c6e2872f13b7d1161bae1950ff4229740d806f0a102b0686a",
+      "reject": false
+    },
+    "Finding_Summary": "Using a superconducting quantum processor to prepare a biseparable three-qubit state, the study finds genuine multipartite entanglement activated when three copies are combined, certified by a fully decomposable entanglement witness.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
