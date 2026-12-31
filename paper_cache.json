@@ -9928,5 +9928,131 @@
     "Finding_Summary": "Using a superconducting quantum processor to prepare a biseparable three-qubit state, the study finds genuine multipartite entanglement activated when three copies are combined, certified by a fully decomposable entanglement witness.",
     "Finding_Language": "en",
     "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.48783v1": {
+    "Title": "High-Q Diamond Bulk Acoustic Wave Resonators Coupled to Silicon-Vacancy Centers",
+    "Date": "2026-12-30T16:25:59Z",
+    "Quality_Filter": {
+      "fingerprint": "57364b85f58489942b6814b1f9f11703650cc802ed18db75d0f933d9c22e3fd0",
+      "reject": false
+    },
+    "Finding_Summary": "Using high-power impulse magnetron sputtering to grow AlN on diamond HBARs with SiV centers at a 3 GHz acoustic antinode, the study finds a zero-point longitudinal strain of up to (6.52±0.15)×10⁻¹³ at the SiV.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.26782v2": {
+    "Title": "Stabilization of Interband Phase Solitons in Two-Band Noncentrosymmetric Superconducting Rings",
+    "Date": "2026-12-30T13:34:51Z",
+    "Quality_Filter": {
+      "fingerprint": "e43af2d165c1e47bacf6d3d2650ec82ce6ef3e7dff3a7f25d125019c2e16459c",
+      "reject": false
+    },
+    "Finding_Summary": "Using current–flux measurements in equilibrium states, the study finds that breaking inversion symmetry makes an interband phase soliton with finite winding number the ground state, revealed by field-odd soliton branches bounded by two unequal current jumps.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2604.27567v2": {
+    "Title": "Experimental detection of entanglement in multimode Gaussian states from high-order intensity correlation moments",
+    "Date": "2026-12-30T13:13:40Z",
+    "Quality_Filter": {
+      "fingerprint": "168887b412132843b2f73cac0165219367ed9eb1569ecedfccaef2374dbce0a1",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2612.48410v1": {
+    "Title": "Imaging two-dimensional magnetic fields by reversing quantum scrambling",
+    "Date": "2026-12-30T13:09:41Z",
+    "Quality_Filter": {
+      "fingerprint": "56a74df548a78eb93b4c115cb3ff7449834869f94041506b9ccc9d7b13a3f040",
+      "reject": false
+    },
+    "Finding_Summary": "Using a global echo on a superconducting qubit grid without suppressing interactions, the study finds a uniform-field quantum Fisher information scaling quadratically with time and linearly with qubit number, reaching about 90% of the non-interacting limit.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2610.19269v3": {
+    "Title": "Spectral signatures of spin textures and the emergence of a pseudogap",
+    "Date": "2026-12-30T12:59:02Z",
+    "Quality_Filter": {
+      "fingerprint": "385ee9a04ba363bbe8744a425d2bcaf3a5479938fbccd2d1d7ee2a96cee5a9e7",
+      "reject": false
+    },
+    "Finding_Summary": "Using mean-field solutions of the 2D Hubbard model, the study finds that the doped antiferromagnet develops quasi-degenerate antiphase-domain textures whose spectral functions reproduce pseudogap fingerprints, with partial thermal disordering making the spin textures thermodynamically stable.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.48337v1": {
+    "Title": "Asymmetric and Scalable Electronic Hysteresis Induced by Ratchetlike Charge Injections in Van der Waals Heterostructures",
+    "Date": "2026-12-30T12:17:05Z",
+    "Quality_Filter": {
+      "fingerprint": "40b4c9bf6700681ecf543b815bda70329884732b235387f01f726c103077a3fe",
+      "reject": false
+    },
+    "Finding_Summary": "Using hysteretic transport measurements on dual-gated hBN/graphene/hBN heterostructures, the study finds asymmetric, continuously scalable ratchet-like hysteresis that rules out moiré and twist-angle mechanisms and suggests defect–channel interplay.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.48277v1": {
+    "Title": "Layer-dependent electron-phonon coupling and superconductivity in MgB2-type ternary borides",
+    "Date": "2026-12-30T11:35:52Z",
+    "Quality_Filter": {
+      "fingerprint": "683b1f24c84ba5e511620ace07c6dcb5a1955d7ae1247963d42d731b566c7950",
+      "reject": false
+    },
+    "Finding_Summary": "Using MatterSim-based convex-hull prescreening with a zone-center electron-phonon coupling descriptor and full Brillouin-zone EPC calculations, the study finds ten MgB₂-type ternary borides with Allen-Dynes Tc above MgB₂'s 22.3 K, the highest being 43.8 K for Ni₂TiB₆.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2608.30438v3": {
+    "Title": "Evanescent-mode Casimir-Josephson force and gate-controlled resonances in ballistic graphene Josephson junctions",
+    "Date": "2026-12-30T11:28:09Z",
+    "Quality_Filter": {
+      "fingerprint": "51c1d3204db454a1aeb72f55dd9492b2cfc29ee0165b690333872b508f3e31d8",
+      "reject": false
+    },
+    "Finding_Summary": "Using an energy-dependent Dirac scattering determinant, the study finds that gate voltage and superconducting phase can reverse the longitudinal force in a ballistic graphene Josephson junction, with the explicit length derivative narrowing the first negative-force interval by 67% relative to the CPR reconstruction.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.48225v1": {
+    "Title": "Emergence of a superconducting $T_c$ plateau in imbalanced trilayer Hubbard model",
+    "Date": "2026-12-30T11:05:24Z",
+    "Quality_Filter": {
+      "fingerprint": "fd4011f086f1b6221d323e4d4f34e7843666c12f34d6d247103b962e2af37f8e",
+      "reject": false
+    },
+    "Finding_Summary": "Using dynamical cluster quantum Monte Carlo calculations of the imbalanced trilayer Hubbard model, the study finds a Tc plateau over average hole doping δ_avg = 0.1 to 0.175, with interplay between inner and outer layers enhancing the superconducting instability hosted dominantly in the inner layer.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.48203v1": {
+    "Title": "Absence of superconductivity in the half-filled $t$-$J$-$U$ model",
+    "Date": "2026-12-30T10:49:28Z",
+    "Quality_Filter": {
+      "fingerprint": "b0bdc59b3068be5e462e6f31f6ce0810528badc46f6da185cc1dbbe94eda1c6c",
+      "reject": false
+    },
+    "Finding_Summary": "Using a proof (formally verified in the Lean theorem prover) for the half-filled t-J-U model on connected bipartite graphs with maximum degree Δ and JΔ≤4U, the study finds that the largest eigenvalue of the two-particle reduced density matrix is o(V), excluding superconducting off-diagonal long-range order.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
+  },
+  "https://arxiv.org/abs/2612.48163v1": {
+    "Title": "Superconducting Quantum Technology Education in the OpenSuperQPlus project",
+    "Date": "2026-12-30T10:17:34Z",
+    "Quality_Filter": {
+      "fingerprint": "3dfe14b10d624241c29a70e41162db831657c902a2ddb4fcf55519d36ad7f8e4",
+      "reject": true
+    }
+  },
+  "https://arxiv.org/abs/2610.35227v5": {
+    "Title": "Experimental Demonstration of Parallel Frequency-Division Multiplexing for a Universal Gate Set on a Superconducting Quantum Processor",
+    "Date": "2026-12-30T10:05:16Z",
+    "Quality_Filter": {
+      "fingerprint": "0006e57566787d3abe3770074b3cc49bca1414d4b1610aefbec3dc43aae735aa",
+      "reject": false
+    },
+    "Finding_Summary": "Using the first experimental demonstration of 1:4 parallel frequency-division multiplexing for a universal gate set on a superconducting processor, the study finds average errors of (6.4±0.2)×10⁻³ for microwave-driven CZ gates and (10.6±0.2)×10⁻⁴ for XY(π/2) gates, without statistically significant multiplexing-induced degradation.",
+    "Finding_Language": "en",
+    "Finding_Version": 2
   }
 }
